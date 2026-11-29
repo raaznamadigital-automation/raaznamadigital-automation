@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "title": "फाइबर-ऑप्टिक केबल ने भूकंप का छिपा राज़ कैसे पकड़ा?",
+  "narration": "क्या आप जानते हैं, फाइबर-ऑप्टिक केबल सिर्फ इंटरनेट डेटा ही नहीं, धरती के कंपन भी पकड़ सकती है? नवंबर 2026 में Science जर्नल में प्रकाशित एक अध्ययन ने कैलिफोर्निया के एक छोटे भूकंप को बेहद बारीकी से रिकॉर्ड किया। वैज्ञानिकों ने Distributed Acoustic Sensing तकनीक से फाइबर केबल के कंपन पढ़े। उन्हें भूकंप के दौरान दो अलग-अलग rupture episodes मिले, जिनके बीच सिर्फ 42 milliseconds का अंतर था। यानी एक ही भूकंप के टूटने की प्रक्रिया में रुकावट आई और फिर दोबारा हलचल शुरू हुई। यह तकनीक भविष्य में भूकंपों को समझने और निगरानी बेहतर बनाने में मदद कर सकती है।",
+  "scenes": [
+    {
+      "caption": "फाइबर-ऑप्टिक केबल… इंटरनेट से आगे भी कुछ कर सकती है!"
+    },
+    {
+      "caption": "Science जर्नल में 26 नवंबर 2026 को नया अध्ययन प्रकाशित हुआ।"
+    },
+    {
+      "caption": "कैलिफोर्निया के छोटे भूकंप को केबल के कंपन से रिकॉर्ड किया गया।"
+    },
+    {
+      "caption": "तकनीक का नाम है Distributed Acoustic Sensing — DAS।"
+    },
+    {
+      "caption": "वैज्ञानिकों ने दो rupture episodes के बीच सिर्फ 42 milliseconds पाए।"
+    },
+    {
+      "caption": "यह खोज भूकंप के अंदर चलने वाली प्रक्रिया समझने में मदद कर सकती है।"
+    }
+  ],
+  "description": "फाइबर-ऑप्टिक केबल अब सिर्फ डेटा ट्रांसफर तक सीमित नहीं हैं। Distributed Acoustic Sensing (DAS) तकनीक से वैज्ञानिक केबल के कंपन का विश्लेषण कर भूकंप की प्रक्रिया को बेहद बारीकी से समझ सकते हैं। यह Short Science (26 Nov 2026) में प्रकाशित शोध पर आधारित है।\n\nSources:\nhttps://www.lifescience.net/publications/2324925/millimeter-scale-imaging-of-fragmented-earthquake/\nhttps://visualize.jove.com/43097642-millisecond-scale-imaging-of-fragmented-earthquake-rupture-by-near-source-fiber-optic-sensing",
+  "hashtags": [
+    "#RaaznamaOfficial",
+    "#ScienceHindi",
+    "#Earthquake",
+    "#Technology",
+    "#HindiShorts"
+  ],
+  "sources": [
+    "https://www.lifescience.net/publications/2324925/millimeter-scale-imaging-of-fragmented-earthquake/",
+    "https://visualize.jove.com/43097642-millisecond-scale-imaging-of-fragmented-earthquake-rupture-by-near-source-fiber-optic-sensing"
+  ]
+}
