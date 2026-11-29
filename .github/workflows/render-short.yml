@@ -5,7 +5,7 @@ on:
       - "content/daily.json"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -28,3 +28,11 @@ jobs:
           path: output/raaznama-short.mp4
           if-no-files-found: error
           retention-days: 7
+      - name: Publish preview asset for approval and vidIQ import
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="raaznama-short-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$TAG" output/raaznama-short.mp4 \
+            --title "$TAG" \
+            --notes "Raaznama Official Short preview. Approval required before YouTube publishing."
