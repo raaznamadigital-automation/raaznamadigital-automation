@@ -33,5 +33,6 @@
   "sources": [
     "https://www.lifescience.net/publications/2324925/millimeter-scale-imaging-of-fragmented-earthquake/",
     "https://visualize.jove.com/43097642-millisecond-scale-imaging-of-fragmented-earthquake-rupture-by-near-source-fiber-optic-sensing"
-  ]
+  ],
+  "render_revision": "release-enabled-v1"
 }
