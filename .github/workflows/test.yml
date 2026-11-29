@@ -1,1 +1,19 @@
 
+name: Raaznama Automation Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify automation runner
+        run: |
+          echo "Raaznama automation runner started"
+          echo "Checking Python..."
+          python3 --version
+          echo "Checking FFmpeg..."
+          ffmpeg -version | head -n 1
+          echo "Raaznama automation test completed"
