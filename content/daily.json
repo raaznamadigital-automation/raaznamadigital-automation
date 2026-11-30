@@ -4,25 +4,32 @@
   "narration": "तमिलनाडु के समुद्र में गोताखोरों को ऐसा बर्तन मिला है, जो हजारों साल पुराने विदेशी व्यापार का सुराग दे सकता है। यह जगह है पूम्पुहार—प्राचीन चोल बंदरगाह। 2026 की पानी के नीचे हुई खोज में पश्चिम एशिया से जुड़ा टॉरपीडो जार का टुकड़ा, चार प्राचीन रिंग-वेल और 250 से ज्यादा मिट्टी के बर्तनों के टुकड़े मिले। ऐसे जार जहाज़ों से तेल या शराब जैसे तरल ले जाने में इस्तेमाल होते थे। रिंग-वेल समुद्र तल पर क्यों हैं? शायद यहाँ कभी नदी की पुरानी धारा थी। अब तक खोज का करीब दस प्रतिशत हिस्सा ही जाँचा गया है। असली कहानी अभी बाकी है।",
   "scenes": [
     {
-      "caption": "समुद्र के नीचे… एक प्राचीन बंदरगाह का सुराग!"
+      "caption": "समुद्र के नीचे… एक प्राचीन बंदरगाह का सुराग!",
+      "visual": "underwater scuba diver ocean archaeology"
     },
     {
-      "caption": "जगह है पूम्पुहार — तमिलनाडु का ऐतिहासिक चोल बंदरगाह।"
+      "caption": "जगह है पूम्पुहार — तमिलनाडु का ऐतिहासिक चोल बंदरगाह।",
+      "visual": "Poompuhar Tamil Nadu coast aerial coastline"
     },
     {
-      "caption": "मिला पश्चिम एशिया से जुड़ा टॉरपीडो जार का टुकड़ा।"
+      "caption": "मिला पश्चिम एशिया से जुड़ा टॉरपीडो जार का टुकड़ा।",
+      "visual": "ancient amphora torpedo jar pottery underwater archaeology"
     },
     {
-      "caption": "ऐसे जार जहाज़ों में तेल या शराब जैसे तरल ले जाते थे।"
+      "caption": "ऐसे जार जहाज़ों में तेल या शराब जैसे तरल ले जाते थे।",
+      "visual": "ancient ceramic pottery shards archaeological excavation"
     },
     {
-      "caption": "चार रिंग-वेल और 250 से ज्यादा मिट्टी के टुकड़े भी मिले।"
+      "caption": "चार रिंग-वेल और 250 से ज्यादा मिट्टी के टुकड़े भी मिले।",
+      "visual": "ancient brick ring well archaeological site"
     },
     {
-      "caption": "समुद्र तल पर रिंग-वेल? शायद यहाँ कभी नदी बहती थी।"
+      "caption": "समुद्र तल पर रिंग-वेल? शायद यहाँ कभी नदी बहती थी।",
+      "visual": "underwater ocean seabed diver archaeology"
     },
     {
-      "caption": "अभी खोज का करीब 10% हिस्सा ही जाँचा गया है।"
+      "caption": "अभी खोज का करीब 10% हिस्सा ही जाँचा गया है।",
+      "visual": "underwater archaeological excavation ocean divers"
     }
   ],
   "description": "तमिलनाडु के तट पर प्राचीन पूम्पुहार (कावेरीपट्टिनम) के पास 2026 की underwater archaeological exploration में पश्चिम एशिया से जुड़ा torpedo jar fragment, चार ring wells और 250 से अधिक ceramic fragments मिले। विशेषज्ञों के अनुसार यह खोज प्राचीन समुद्री व्यापार और बदलती तटीय भू-आकृति को समझने में मदद कर सकती है। अभी पूरे क्षेत्र का केवल लगभग 10% हिस्सा खोजा गया है—इसलिए कई सवाल बाकी हैं।\n\nSources:\nhttps://www.newindianexpress.com/states/tamil-nadu/2026/Sep/24/underwater-exploration-in-poompuhar-to-resume-in-january\nhttps://indianexpress.com/article/explained/explained-history/poompuhar-excavation-west-asia-jar-chola-port-tamil-nadu-10893973/\nhttps://em.nationalgeographic.com/H/2/v63000001a18a1fd46eac765c4d02f33d31/c7b57ec0-1571-42a1-b7bb-9555d47447b7/HTML",
