@@ -1,98 +1,93 @@
 #!/usr/bin/env python3
-import json, math, os, subprocess, sys, textwrap
+import json, os, subprocess, sys, urllib.parse, urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
-if len(sys.argv) != 3:
-    raise SystemExit("Usage: render_short.py content.json output.mp4")
 src, out = Path(sys.argv[1]), Path(sys.argv[2])
 data = json.loads(src.read_text(encoding="utf-8"))
-title = str(data.get("title", "Raaznama")).strip()
-narration = str(data.get("narration", "")).strip()
-scenes = data.get("scenes", [])
-if not narration or not isinstance(scenes, list) or len(scenes) < 4:
-    raise SystemExit("JSON must contain narration and at least 4 scenes.")
-if not (30 <= len(narration.split()) <= 125):
-    raise SystemExit("Narration must contain 30–125 space-separated words; revise to fit 30–60 seconds.")
-out.parent.mkdir(parents=True, exist_ok=True)
-work = Path("render_tmp")
-work.mkdir(exist_ok=True)
+title, narration, scenes = data["title"], data["narration"], data["scenes"]
+if len(scenes) < 5 or not narration:
+    raise SystemExit("Need narration and at least five scenes.")
+work = Path("render_tmp"); work.mkdir(exist_ok=True)
 font_path = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"
 if not Path(font_path).exists():
-    candidates = list(Path("/usr/share/fonts").rglob("*Devanagari*Regular*.ttf"))
-    if not candidates:
-        raise SystemExit("Noto Devanagari font not found.")
-    font_path = str(candidates[0])
-font = ImageFont.truetype(font_path, 58)
-small = ImageFont.truetype(font_path, 34)
-title_font = ImageFont.truetype(font_path, 70)
-
-def wrap(draw, text, fnt, max_width):
+    font_path = str(next(Path("/usr/share/fonts").rglob("*Devanagari*Regular*.ttf")))
+font = ImageFont.truetype(font_path, 56)
+small = ImageFont.truetype(font_path, 32)
+def commons_image(query, dest):
+    params = urllib.parse.urlencode({"action":"query","format":"json","generator":"search","gsrsearch":query+" filetype:bitmap","gsrnamespace":6,"gsrlimit":8,"prop":"imageinfo","iiprop":"url","iiurlwidth":1200})
+    req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?"+params, headers={"User-Agent":"RaaznamaShortRenderer/1.0 (educational video; contact: creator)"})
+    try:
+        obj = json.loads(urllib.request.urlopen(req, timeout=18).read())
+        pages = list(obj.get("query",{}).get("pages",{}).values())
+        for page in pages:
+            info = page.get("imageinfo", [{}])[0]
+            url = info.get("thumburl") or info.get("url")
+            if url and any(x in url.lower() for x in (".jpg",".jpeg",".png",".webp")):
+                request = urllib.request.Request(url, headers={"User-Agent":"RaaznamaShortRenderer/1.0"})
+                raw = urllib.request.urlopen(request, timeout=25).read()
+                dest.write_bytes(raw)
+                return True
+    except Exception as e:
+        print("Commons lookup failed:", query, str(e)[:160])
+    return False
+def wrap(draw, text, fnt, maxw):
     words, lines, line = str(text).split(), [], ""
     for word in words:
-        trial = (line + " " + word).strip()
-        if draw.textbbox((0,0), trial, font=fnt)[2] <= max_width:
-            line = trial
+        trial=(line+" "+word).strip()
+        if draw.textbbox((0,0),trial,font=fnt)[2] <= maxw: line=trial
         else:
             if line: lines.append(line)
-            line = word
+            line=word
     if line: lines.append(line)
     return lines
-
-# Free Hindi speech synthesis. Fail clearly if this runner lacks the Hindi voice.
-subprocess.run(["espeak-ng", "--voices=hi"], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-audio = work / "narration.wav"
-subprocess.run(["espeak-ng", "-v", "hi", "-s", "145", "-a", "165", "-w", str(audio), narration], check=True)
-probe = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(audio)], text=True)
-duration = float(probe.strip())
-if duration < 25 or duration > 62:
-    raise SystemExit(f"Voiceover duration {duration:.1f}s is outside the 25–62s render tolerance; revise narration.")
-scene_count = len(scenes)
-segment = duration / scene_count
-files = []
-for i, scene in enumerate(scenes, 1):
-    caption = str(scene.get("caption", "")).strip()
-    if not caption: raise SystemExit(f"Scene {i} has no caption.")
-    im = Image.new("RGB", (1080,1920), (12,18,34))
-    px = im.load()
-    for y in range(1920):
-        t = y/1920
-        col = (int(12+20*t), int(18+13*t), int(34+35*t))
-        for x in range(1080): px[x,y] = col
-    d = ImageDraw.Draw(im)
-    d.rounded_rectangle((64,90,1016,1830), radius=42, outline=(185,145,78), width=4)
-    d.text((100,140), "RAAZNAMA OFFICIAL", font=small, fill=(226,197,135))
-    d.text((930,140), f"{i:02d}/{scene_count:02d}", font=small, fill=(226,197,135), anchor="ra")
-    d.line((100,220,980,220), fill=(185,145,78), width=3)
-    y = 430
-    for line in wrap(d, title, title_font, 850)[:3]:
-        d.text((540,y), line, font=title_font, fill=(250,239,214), anchor="mm", align="center")
-        y += 100
-    d.rounded_rectangle((105,850,975,1390), radius=36, fill=(25,38,63), outline=(90,113,145), width=3)
-    lines = wrap(d, caption, font, 770)
-    line_height = 88
-    total_h = len(lines)*line_height
-    y = 1120-total_h/2
+audio=work/"voice.wav"
+subprocess.run(["espeak-ng","-v","hi","-s","132","-a","175","-w",str(audio),narration],check=True)
+dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(audio)],text=True).strip())
+if not 30 <= dur <= 60: raise SystemExit(f"Voiceover is {dur:.1f}s; target 30–60s.")
+slides=[]
+for i,scene in enumerate(scenes,1):
+    query=scene.get("visual","underwater archaeology ancient Indian pottery")
+    photo=work/f"photo_{i}.jpg"
+    got=commons_image(query,photo)
+    if got:
+        try:
+            im=Image.open(photo).convert("RGB")
+            iw,ih=im.size; scale=max(1080/iw,1920/ih)
+            im=im.resize((int(iw*scale),int(ih*scale)))
+            x=(im.width-1080)//2; y=(im.height-1920)//2
+            im=im.crop((x,y,x+1080,y+1920))
+            im=ImageEnhance.Brightness(im).enhance(.58)
+        except Exception: got=False
+    if not got:
+        im=Image.new("RGB",(1080,1920),(11,20,38))
+    # cinematic dark gradient and branded title/caption overlay
+    overlay=Image.new("RGBA",(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(overlay)
+    for y in range(1050,1920):
+        alpha=int(25+(y-1050)/870*205)
+        d.line((0,y,1080,y),fill=(4,9,20,alpha))
+    d.rounded_rectangle((55,70,1025,1850),radius=36,outline=(206,169,104,210),width=3)
+    d.text((95,115),"RAAZNAMA OFFICIAL",font=small,fill=(244,211,150,255))
+    d.text((980,115),f"{i:02d}/{len(scenes):02d}",font=small,fill=(244,211,150,255),anchor="ra")
+    cap=scene["caption"]
+    lines=wrap(d,cap,font,850)
+    y=1450-(len(lines)*82)//2
     for line in lines:
-        d.text((540,y), line, font=font, fill=(255,255,255), anchor="mm", align="center")
-        y += line_height
-    d.text((540,1660), "हर कहानी के पीछे छिपा एक राज़", font=small, fill=(226,197,135), anchor="mm")
-    p = work / f"scene_{i:02d}.png"
-    im.save(p)
-    files.append((p, segment))
-concat = work / "slides.txt"
-with concat.open("w", encoding="utf-8") as f:
-    for p, sec in files:
-        f.write(f"file '{p.resolve()}'\n")
-        f.write(f"duration {sec:.4f}\n")
-    f.write(f"file '{files[-1][0].resolve()}'\n")
-# H.264 vertical video, narration audio, no external copyrighted media.
-cmd = ["ffmpeg","-y","-f","concat","-safe","0","-i",str(concat),"-i",str(audio),
-       "-vf","scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,format=yuv420p",
-       "-c:v","libx264","-preset","veryfast","-r","30","-c:a","aac","-b:a","128k",
-       "-shortest","-movflags","+faststart",str(out)]
-subprocess.run(cmd, check=True)
-final_duration = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(out)], text=True).strip())
-if not (30 <= final_duration <= 60):
-    raise SystemExit(f"Rendered video duration {final_duration:.1f}s is not a valid Short.")
-print(f"SUCCESS: {out} ({final_duration:.1f}s)")
+        d.text((540,y),line,font=font,fill=(255,255,255,255),anchor="mm",stroke_width=2,stroke_fill=(0,0,0,210))
+        y+=82
+    d.text((540,1740),"RAAZ • RAHASYA • HAQEEQAT",font=small,fill=(244,211,150,255),anchor="mm")
+    im=Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB")
+    p=work/f"scene_{i:02d}.jpg"; im.save(p,quality=91); slides.append(p)
+# Create gentle push-in motion on each image and concatenate.
+seg=dur/len(slides); clips=[]
+for i,p in enumerate(slides):
+    clip=work/f"clip_{i:02d}.mp4"; clips.append(clip)
+    vf=f"scale=1200:2134,zoompan=z='min(zoom+0.0008,1.08)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,trim=duration={seg:.4f},setpts=PTS-STARTPTS,format=yuv420p"
+    subprocess.run(["ffmpeg","-y","-loop","1","-i",str(p),"-vf",vf,"-t",f"{seg:.4f}","-an","-c:v","libx264","-preset","veryfast","-r","30",str(clip)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+concat=work/"clips.txt"
+concat.write_text("".join(f"file '{p.resolve()}'\n" for p in clips),encoding="utf-8")
+out.parent.mkdir(parents=True,exist_ok=True)
+subprocess.run(["ffmpeg","-y","-f","concat","-safe","0","-i",str(concat),"-i",str(audio),"-map","0:v:0","-map","1:a:0","-c:v","copy","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",str(out)],check=True)
+final=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(out)],text=True).strip())
+if not 30 <= final <= 60: raise SystemExit(f"Final duration {final:.1f}s invalid.")
+print(f"SUCCESS: {out} {final:.1f}s; Wikimedia Commons visual assets used where available.")
