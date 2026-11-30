@@ -12,25 +12,57 @@ work = Path("render_tmp"); work.mkdir(exist_ok=True)
 font_path = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"
 if not Path(font_path).exists():
     font_path = str(next(Path("/usr/share/fonts").rglob("*Devanagari*Regular*.ttf")))
-font = ImageFont.truetype(font_path, 56)
-small = ImageFont.truetype(font_path, 32)
+font = ImageFont.truetype(font_path, 56, layout_engine=ImageFont.Layout.RAQM)
+small = ImageFont.truetype(font_path, 32, layout_engine=ImageFont.Layout.RAQM)
 def commons_image(query, dest):
-    params = urllib.parse.urlencode({"action":"query","format":"json","generator":"search","gsrsearch":query+" filetype:bitmap","gsrnamespace":6,"gsrlimit":8,"prop":"imageinfo","iiprop":"url","iiurlwidth":1200})
-    req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?"+params, headers={"User-Agent":"RaaznamaShortRenderer/1.0 (educational video; contact: creator)"})
-    try:
-        obj = json.loads(urllib.request.urlopen(req, timeout=18).read())
-        pages = list(obj.get("query",{}).get("pages",{}).values())
-        for page in pages:
-            info = page.get("imageinfo", [{}])[0]
-            url = info.get("thumburl") or info.get("url")
-            if url and any(x in url.lower() for x in (".jpg",".jpeg",".png",".webp")):
-                request = urllib.request.Request(url, headers={"User-Agent":"RaaznamaShortRenderer/1.0"})
+    # Try the complete query and progressively broader searches. Never silently
+    # accept a missing/invalid visual: the caller enforces a visual coverage gate.
+    terms = [query, " ".join(query.split()[:4]), "underwater archaeology ocean diver"]
+    seen = set()
+    for term in terms:
+        if not term or term in seen: 
+            continue
+        seen.add(term)
+        params = urllib.parse.urlencode({
+            "action":"query", "format":"json", "generator":"search",
+            "gsrsearch":term, "gsrnamespace":6, "gsrlimit":12,
+            "prop":"imageinfo", "iiprop":"url|extmetadata", "iiurlwidth":1600
+        })
+        req = urllib.request.Request(
+            "https://commons.wikimedia.org/w/api.php?"+params,
+            headers={"User-Agent":"RaaznamaOfficialShorts/1.1 (educational video; contact via YouTube channel)"}
+        )
+        try:
+            obj = json.loads(urllib.request.urlopen(req, timeout=20).read())
+            pages = list(obj.get("query",{}).get("pages",{}).values())
+            # Prefer images with useful photographic dimensions; ignore logos/icons.
+            pages.sort(key=lambda p: ("map" in p.get("title","").lower(), "logo" in p.get("title","").lower()))
+            for page in pages:
+                info = page.get("imageinfo", [{}])[0]
+                url = info.get("thumburl") or info.get("url")
+                if not url:
+                    continue
+                request = urllib.request.Request(url, headers={"User-Agent":"RaaznamaOfficialShorts/1.1"})
                 raw = urllib.request.urlopen(request, timeout=25).read()
-                dest.write_bytes(raw)
-                return True
-    except Exception as e:
-        print("Commons lookup failed:", query, str(e)[:160])
+                if len(raw) < 18000:
+                    continue
+                tmp = dest.with_suffix(".download")
+                tmp.write_bytes(raw)
+                try:
+                    test = Image.open(tmp)
+                    if test.width < 640 or test.height < 360:
+                        tmp.unlink(missing_ok=True); continue
+                    test.verify()
+                    tmp.replace(dest)
+                    print("VISUAL OK:", page.get("title","")[:100])
+                    return True
+                except Exception:
+                    tmp.unlink(missing_ok=True)
+        except Exception as e:
+            print("Commons lookup failed:", term, str(e)[:160])
+    print("VISUAL MISSING:", query)
     return False
+
 def wrap(draw, text, fnt, maxw):
     words, lines, line = str(text).split(), [], ""
     for word in words:
@@ -41,11 +73,18 @@ def wrap(draw, text, fnt, maxw):
             line=word
     if line: lines.append(line)
     return lines
-audio=work/"voice.wav"
-subprocess.run(["espeak-ng","-v","hi","-s","132","-a","175","-w",str(audio),narration],check=True)
+audio=work/"voice.mp3"
+# Natural Hindi neural voice; free Edge TTS endpoint, no vidIQ credits or paid AI credits.
+subprocess.run([
+    sys.executable,"-m","edge_tts",
+    "--voice","hi-IN-MadhurNeural",
+    "--rate","-5%","--volume","+8%",
+    "--text",narration,"--write-media",str(audio)
+],check=True)
 dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(audio)],text=True).strip())
 if not 30 <= dur <= 60: raise SystemExit(f"Voiceover is {dur:.1f}s; target 30–60s.")
 slides=[]
+missing_visuals=0
 for i,scene in enumerate(scenes,1):
     query=scene.get("visual","underwater archaeology ancient Indian pottery")
     photo=work/f"photo_{i}.jpg"
@@ -60,6 +99,7 @@ for i,scene in enumerate(scenes,1):
             im=ImageEnhance.Brightness(im).enhance(.58)
         except Exception: got=False
     if not got:
+        missing_visuals += 1
         im=Image.new("RGB",(1080,1920),(11,20,38))
     # cinematic dark gradient and branded title/caption overlay
     overlay=Image.new("RGBA",(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(overlay)
@@ -73,11 +113,15 @@ for i,scene in enumerate(scenes,1):
     lines=wrap(d,cap,font,850)
     y=1450-(len(lines)*82)//2
     for line in lines:
-        d.text((540,y),line,font=font,fill=(255,255,255,255),anchor="mm",stroke_width=2,stroke_fill=(0,0,0,210))
+        d.text((540,y),line,font=font,fill=(255,255,255,255),anchor="mm",stroke_width=2,stroke_fill=(0,0,0,210),language="hi")
         y+=82
     d.text((540,1740),"RAAZ • RAHASYA • HAQEEQAT",font=small,fill=(244,211,150,255),anchor="mm")
     im=Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB")
     p=work/f"scene_{i:02d}.jpg"; im.save(p,quality=91); slides.append(p)
+# Stop instead of silently shipping empty navy slides.
+if missing_visuals:
+    raise SystemExit(f"QUALITY GATE FAILED: {missing_visuals}/{len(scenes)} scenes have no verified photo. No MP4 will be published.")
+
 # Create gentle push-in motion on each image and concatenate.
 seg=dur/len(slides); clips=[]
 for i,p in enumerate(slides):
