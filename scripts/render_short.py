@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, re, hashlib, subprocess, sys, urllib.parse, urllib.request
+import json, os, re, time, hashlib, subprocess, sys, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
@@ -26,6 +26,7 @@ def commons_image(query, dest):
                "dissertation","catalogue","catalog","poster","logo")
     candidates = []
     for term in dict.fromkeys(searches):
+        time.sleep(1.6)  # respect Wikimedia Commons API throttling
         params = urllib.parse.urlencode({
             "action":"query","format":"json","generator":"search","gsrsearch":term,
             "gsrnamespace":6,"gsrlimit":30,"prop":"imageinfo",
