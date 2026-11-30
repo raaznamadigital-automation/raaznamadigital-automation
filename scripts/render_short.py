@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, subprocess, sys, urllib.parse, urllib.request
+import json, os, re, hashlib, subprocess, sys, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
@@ -13,54 +13,69 @@ font_path = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"
 if not Path(font_path).exists():
     font_path = str(next(Path("/usr/share/fonts").rglob("*Devanagari*Regular*.ttf")))
 font = ImageFont.truetype(font_path, 56, layout_engine=ImageFont.Layout.RAQM)
-small = ImageFont.truetype(font_path, 32, layout_engine=ImageFont.Layout.RAQM)
+small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 28)
+used_visual_hashes = set()
 def commons_image(query, dest):
-    # Try the complete query and progressively broader searches. Never silently
-    # accept a missing/invalid visual: the caller enforces a visual coverage gate.
-    terms = [query, " ".join(query.split()[:4]), "underwater archaeology ocean diver"]
-    seen = set()
-    for term in terms:
-        if not term or term in seen: 
-            continue
-        seen.add(term)
+    # Relevant, distinct photographic assets only. Reject PDFs, diagrams and
+    # generic fallback images that previously produced irrelevant scenes.
+    stop = {"and","the","for","with","from","near","photo","photograph","image","file","of","in","a","an"}
+    tokens = [x for x in re.findall(r"[a-z0-9]+", query.lower()) if x not in stop]
+    searches = [query, " ".join(tokens[:3])]
+    blocked = ("report","journal","archive","book","volume","pdf","thesis","paper",
+               "architecture","diagram","map","chart","plan","drawing","scan","djvu",
+               "dissertation","catalogue","catalog","poster","logo")
+    candidates = []
+    for term in dict.fromkeys(searches):
         params = urllib.parse.urlencode({
-            "action":"query", "format":"json", "generator":"search",
-            "gsrsearch":term, "gsrnamespace":6, "gsrlimit":12,
-            "prop":"imageinfo", "iiprop":"url|extmetadata", "iiurlwidth":1600
+            "action":"query","format":"json","generator":"search","gsrsearch":term,
+            "gsrnamespace":6,"gsrlimit":30,"prop":"imageinfo",
+            "iiprop":"url|mime|size","iiurlwidth":1600
         })
         req = urllib.request.Request(
             "https://commons.wikimedia.org/w/api.php?"+params,
-            headers={"User-Agent":"RaaznamaOfficialShorts/1.1 (educational video; contact via YouTube channel)"}
+            headers={"User-Agent":"RaaznamaOfficialShorts/1.2 (educational video)"}
         )
         try:
-            obj = json.loads(urllib.request.urlopen(req, timeout=20).read())
-            pages = list(obj.get("query",{}).get("pages",{}).values())
-            # Prefer images with useful photographic dimensions; ignore logos/icons.
-            pages.sort(key=lambda p: ("map" in p.get("title","").lower(), "logo" in p.get("title","").lower()))
-            for page in pages:
-                info = page.get("imageinfo", [{}])[0]
-                url = info.get("thumburl") or info.get("url")
-                if not url:
+            obj=json.loads(urllib.request.urlopen(req,timeout=15).read())
+            for page in obj.get("query",{}).get("pages",{}).values():
+                name=page.get("title","").lower()
+                if any(word in name for word in blocked):
                     continue
-                request = urllib.request.Request(url, headers={"User-Agent":"RaaznamaOfficialShorts/1.1"})
-                raw = urllib.request.urlopen(request, timeout=25).read()
-                if len(raw) < 18000:
+                info=page.get("imageinfo",[{}])[0]
+                url=info.get("thumburl") or info.get("url")
+                if not url or info.get("mime") not in ("image/jpeg","image/png","image/webp"):
                     continue
-                tmp = dest.with_suffix(".download")
-                tmp.write_bytes(raw)
-                try:
-                    test = Image.open(tmp)
-                    if test.width < 640 or test.height < 360:
-                        tmp.unlink(missing_ok=True); continue
-                    test.verify()
-                    tmp.replace(dest)
-                    print("VISUAL OK:", page.get("title","")[:100])
-                    return True
-                except Exception:
-                    tmp.unlink(missing_ok=True)
+                score=sum(1 for token in tokens if token in name)
+                candidates.append((score,page,url))
         except Exception as e:
-            print("Commons lookup failed:", term, str(e)[:160])
-    print("VISUAL MISSING:", query)
+            print("Commons lookup failed:",term,str(e)[:120])
+    # Only accept a meaningful title match; do not reuse the same image twice.
+    candidates.sort(key=lambda x:x[0],reverse=True)
+    for score,page,url in candidates:
+        if score < 1:
+            continue
+        try:
+            request=urllib.request.Request(url,headers={"User-Agent":"RaaznamaOfficialShorts/1.2"})
+            raw=urllib.request.urlopen(request,timeout=15).read()
+            digest=hashlib.sha256(raw).hexdigest()
+            if digest in used_visual_hashes or len(raw)<25000:
+                continue
+            tmp=dest.with_suffix(".download"); tmp.write_bytes(raw)
+            test=Image.open(tmp).convert("RGB")
+            if test.width<700 or test.height<400:
+                tmp.unlink(missing_ok=True); continue
+            # Reject near-blank / low-information images.
+            import statistics
+            if min(statistics.pstdev(test.getchannel(ch).getdata()) for ch in range(3)) < 8:
+                tmp.unlink(missing_ok=True); continue
+            test.verify()
+            tmp.replace(dest); used_visual_hashes.add(digest)
+            print("VISUAL OK:",page.get("title","")[:100],"relevance",score)
+            return True
+        except Exception:
+            try: tmp.unlink(missing_ok=True)
+            except Exception: pass
+    print("VISUAL MISSING / IRRELEVANT:",query)
     return False
 
 def wrap(draw, text, fnt, maxw):
@@ -96,7 +111,7 @@ for i,scene in enumerate(scenes,1):
             im=im.resize((int(iw*scale),int(ih*scale)))
             x=(im.width-1080)//2; y=(im.height-1920)//2
             im=im.crop((x,y,x+1080,y+1920))
-            im=ImageEnhance.Brightness(im).enhance(.58)
+            im=ImageEnhance.Brightness(im).enhance(.70)
         except Exception: got=False
     if not got:
         missing_visuals += 1
@@ -115,7 +130,7 @@ for i,scene in enumerate(scenes,1):
     for line in lines:
         d.text((540,y),line,font=font,fill=(255,255,255,255),anchor="mm",stroke_width=2,stroke_fill=(0,0,0,210),language="hi")
         y+=82
-    d.text((540,1740),"RAAZ • RAHASYA • HAQEEQAT",font=small,fill=(244,211,150,255),anchor="mm")
+    d.text((540,1740),"UNSEEN  •  UNTOLD  •  UNKNOWN",font=small,fill=(244,211,150,255),anchor="mm")
     im=Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB")
     p=work/f"scene_{i:02d}.jpg"; im.save(p,quality=91); slides.append(p)
 # Stop instead of silently shipping empty navy slides.
