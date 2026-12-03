@@ -1,47 +1,49 @@
 {
-  "date": "2026-12-02",
-  "title": "राजस्थान के न्यूक्लियर रिएक्टर में शुरू हुई परमाणु चेन रिएक्शन! लेकिन बिजली कब बनेगी?",
-  "narration": "राजस्थान के एक न्यूक्लियर रिएक्टर में ऐसा क्या हुआ, जिसे भारत की परमाणु यात्रा का बड़ा पड़ाव कहा जा रहा है? 30 नवंबर को रावतभाटा के RAPP-8 ने पहली बार हासिल की ‘फर्स्ट क्रिटिकलिटी’। इसका मतलब है—रिएक्टर के अंदर नियंत्रित परमाणु विखंडन की चेन रिएक्शन खुद को लगातार बनाए रखने लगी। यह भारत का चौथा स्वदेशी 700 मेगावॉट प्रेशराइज्ड हेवी वॉटर रिएक्टर है। लेकिन ध्यान दीजिए—क्रिटिकलिटी का मतलब यह नहीं कि रिएक्टर अभी पूरी क्षमता से बिजली बना रहा है। आगे कम-शक्ति परीक्षण, सुरक्षा जाँच और नियामकीय मंजूरियाँ बाकी हैं। यानी परमाणु ऊर्जा का सफर आगे बढ़ा है, पर असली बिजली उत्पादन तक अभी कुछ कदम बाकी हैं।",
+  "date": "2026-12-03",
+  "title": "क्या Dark Matter बनाता है विशालकाय Black Holes? IIT Bhilai की नई रिसर्च",
+  "narration": "ब्रह्मांड के सबसे बड़े ब्लैक होल इतनी जल्दी इतने विशाल कैसे बन गए? IIT भिलाई के वैज्ञानिकों ने इस रहस्य के लिए एक नया सुराग दिया है—डार्क मैटर। उनकी रिसर्च के मुताबिक, डार्क मैटर खुद ब्लैक होल को खाना नहीं खिलाता। लेकिन उसका गुरुत्वाकर्षण आकाशगंगाओं में गैस को इकट्ठा करने में मदद कर सकता है। यही गैस बाद में ब्लैक होल में गिरकर उसे तेजी से बड़ा कर सकती है। दिलचस्प बात ये है कि बाद में गैस कम पड़ने पर यही प्रक्रिया धीमी भी हो सकती है। यह मॉडल JWST से दिखे रहस्यमय Little Red Dots को समझाने में भी मदद कर सकता है। लेकिन वैज्ञानिकों ने अभी इसे अंतिम जवाब नहीं, एक संभावित व्याख्या बताया है।",
   "scenes": [
     {
-      "caption": "रावतभाटा के RAPP-8 ने हासिल की First Criticality!",
-      "visual": "Rajasthan Rawatbhata nuclear power station exterior industrial reactor facility documentary cinematic"
+      "caption": "विशालकाय Black Holes इतनी जल्दी कैसे बने?",
+      "visual": "Black hole - Messier 87"
     },
     {
-      "caption": "30 नवंबर 2026: रिएक्टर में शुरू हुई नियंत्रित चेन रिएक्शन।",
-      "visual": "scientific nuclear reactor core controlled fission chain reaction educational animation not explosion"
+      "caption": "IIT Bhilai की रिसर्च ने दिया नया सुराग: Dark Matter",
+      "visual": "Dark matter simulation"
     },
     {
-      "caption": "यह भारत का चौथा स्वदेशी 700 MW PHWR है।",
-      "visual": "Indian pressurized heavy water nuclear reactor cutaway diagram educational illustration"
+      "caption": "डार्क मैटर खुद ब्लैक होल को नहीं खिलाता",
+      "visual": "Artist impression of the Black Hole at the heart of M87"
     },
     {
-      "caption": "Criticality का मतलब: रिएक्शन खुद जारी रह सकती है।",
-      "visual": "simple scientific visualization of controlled nuclear fission chain reaction neutrons reactor fuel"
+      "caption": "उसका गुरुत्वाकर्षण गैस को इकट्ठा कर सकता है",
+      "visual": "Galaxy cluster gravitational lensing"
     },
     {
-      "caption": "लेकिन इसका मतलब अभी पूरी बिजली बनना नहीं है।",
-      "visual": "nuclear power plant turbine generator hall educational documentary"
+      "caption": "यही गैस ब्लैक होल को तेजी से बड़ा कर सकती है",
+      "visual": "Supermassive black hole accretion disk"
     },
     {
-      "caption": "अभी बाकी हैं परीक्षण और नियामकीय मंजूरियाँ।",
-      "visual": "nuclear engineers control room monitoring reactor commissioning safety instruments"
+      "caption": "Little Red Dots का रहस्य? अभी जांच जारी है",
+      "visual": "Webb's First Deep Field"
     }
   ],
-  "description": "राजस्थान के रावतभाटा स्थित Rajasthan Atomic Power Project के Unit 8 (RAPP-8) ने 30 नवंबर 2026 को First Criticality हासिल की। यह भारत का चौथा स्वदेशी 700 MW Pressurised Heavy Water Reactor (PHWR) है। First Criticality का अर्थ नियंत्रित, स्वयं-सतत परमाणु विखंडन श्रृंखला अभिक्रिया की शुरुआत है—यह व्यावसायिक बिजली उत्पादन शुरू होने के बराबर नहीं है। आगे commissioning tests और नियामकीय मंजूरियाँ आवश्यक हैं।\n\nSources:\nPMO, 30 Nov 2026: https://www.pmindia.gov.in/en/news_updates/pm-lauds-attainment-of-first-criticality-by-rapp-8-in-rajasthan-as-a-major-milestone-in-indias-nuclear-energy-journey/\nWorld Nuclear News, 1 Dec 2026: https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant\nAERB nuclear projects: https://www.aerb.gov.in/english/regulatory-facilities/npps",
+  "description": "ब्रह्मांड के शुरुआती दौर में कुछ सुपरमैसिव ब्लैक होल इतनी तेजी से कैसे बढ़े? IIT Bhilai के astrophysicists की नई रिसर्च एक संभावित जवाब देती है: Dark Matter Halos का गुरुत्वाकर्षण गैस को इकट्ठा करने में मदद कर सकता है, जिससे ब्लैक होल तेजी से बढ़ें। यह मॉडल JWST द्वारा देखे गए रहस्यमय Little Red Dots को समझने का एक रास्ता भी सुझाता है। ध्यान रहे: यह एक वैज्ञानिक मॉडल है, अंतिम रूप से सिद्ध व्याख्या नहीं।\n\nSources:\nPIB, Ministry of Education, 2 Dec 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344864&lang=2&reg=48\nResearch paper (arXiv, revised 28 Nov 2026): https://arxiv.org/abs/2605.16485\nThe Astrophysical Journal DOI: https://doi.org/10.3847/1538-4357/aec252",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#RAPP8",
-    "#NuclearEnergy",
-    "#Rajasthan",
+    "#DarkMatter",
+    "#BlackHole",
+    "#IITBhilai",
+    "#JamesWebbTelescope",
+    "#SpaceMystery",
     "#ScienceFacts",
-    "#IndiaScience",
     "#HindiShorts"
   ],
   "sources": [
-    "https://www.pmindia.gov.in/en/news_updates/pm-lauds-attainment-of-first-criticality-by-rapp-8-in-rajasthan-as-a-major-milestone-in-indias-nuclear-energy-journey/",
-    "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
-    "https://www.aerb.gov.in/english/regulatory-facilities/npps"
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344864&lang=2&reg=48",
+    "https://arxiv.org/abs/2605.16485",
+    "https://doi.org/10.3847/1538-4357/aec252"
   ],
-  "render_revision": "daily-short-2026-12-02-v1"
+  "thumbnail_concept": "A dramatic supermassive black hole with a faint web-like dark-matter halo around a galaxy; bold Hindi text: 'BLACK HOLES का राज़?' Avoid depicting dark matter as directly visible or as feeding material.",
+  "render_revision": "daily-short-2026-12-03-v1"
 }
