@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "content/daily.json"
+      - "scripts/render_short.py"
   workflow_dispatch:
 permissions:
   contents: write
