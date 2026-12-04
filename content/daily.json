@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "title": "सिर्फ ₹25 का पेपर पैच पसीने से बीमारी की स्क्रीनिंग कर सकता है?",
-  "narration": "सोचिए, सिर्फ पच्चीस रुपये का एक पेपर पैच… जो पसीने में मौजूद नमक को देखकर एक गंभीर जेनेटिक बीमारी की स्क्रीनिंग में मदद कर सकता है! मोहाली के Institute of Nano Science and Technology के वैज्ञानिकों ने ऐसा wearable sensor बनाया है। इसमें पसीना सीधे एक खास कागज़ी पैच में जाता है। पैच के अंदर मौजूद केमिकल chloride से प्रतिक्रिया करके रंग बदलता है। पसीने में chloride का स्तर cystic fibrosis की जांच का एक अहम संकेत है। इसकी disposable patch की सामग्री का अनुमानित खर्च पच्चीस रुपये से कम है, जबकि reusable electronic unit अलग से लगभग 2350 रुपये की है। लेकिन ध्यान रहे—यह screening technology है, अपने आप में अंतिम diagnosis नहीं।",
+  "narration": "क्या पच्चीस रुपये से कम का पेपर पैच पसीने से बीमारी की स्क्रीनिंग में मदद कर सकता है? मोहाली के वैज्ञानिकों ने ऐसा wearable sensor बनाया है। इसमें पसीना खास कागज़ पर इकट्ठा होता है। मौजूद chloride एक रसायन से प्रतिक्रिया करके रंग बदलता है। पसीने में chloride का स्तर Cystic Fibrosis की जांच का अहम संकेत है। पैच की सामग्री की अनुमानित लागत पच्चीस रुपये से कम है। इलेक्ट्रॉनिक यूनिट अलग है। और याद रखें—यह screening तकनीक है, अंतिम diagnosis नहीं।",
   "scenes": [
     {
       "caption": "₹25 से कम का पेपर पैच… बीमारी की स्क्रीनिंग?",
@@ -44,5 +44,5 @@
     "https://doi.org/10.1002/admt.71058"
   ],
   "thumbnail_concept": "Close-up of a small paper patch on a forearm with a visible purple sensing spot, sweat droplet and simple laboratory background; bold Hindi text: '₹25 का SENSOR?'. Make clear it is a research prototype, not a consumer-ready diagnostic kit.",
-  "render_revision": "daily-short-2026-12-04-v1"
+  "render_revision": "daily-short-2026-12-04-v2"
 }
