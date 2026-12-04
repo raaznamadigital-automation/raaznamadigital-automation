@@ -25,6 +25,34 @@ def commons_image(query, dest):
                "architecture","diagram","map","chart","plan","drawing","scan","djvu",
                "dissertation","catalogue","catalog","poster","logo")
     candidates = []
+    # First try Openverse's openly-licensed image index. This is an independent
+    # source, so a Wikimedia Commons 429 does not stop the render.
+    for term in dict.fromkeys(searches):
+        params = urllib.parse.urlencode({
+            "q":term,"page_size":30,"license_type":"commercial",
+            "category":"photograph","mature":"false"
+        })
+        req = urllib.request.Request(
+            "https://api.openverse.org/v1/images/?"+params,
+            headers={"User-Agent":"RaaznamaOfficialShorts/1.2 (educational video)"}
+        )
+        try:
+            obj=json.loads(urllib.request.urlopen(req,timeout=20).read())
+            for item in obj.get("results",[]):
+                name=item.get("title","")
+                tags=" ".join(t.get("name","") for t in item.get("tags",[]))
+                searchable=(name+" "+tags).lower()
+                score=sum(1 for token in tokens if token in searchable)
+                url=item.get("url") or item.get("thumbnail")
+                if url and score >= 2 and not any(word in name.lower() for word in blocked):
+                    meta={"title":name,"license":item.get("license",""),
+                          "license_url":item.get("license_url",""),
+                          "attribution":item.get("attribution",""),
+                          "landing":item.get("foreign_landing_url","")}
+                    candidates.append((score+2,meta,url))
+        except Exception as e:
+            print("Openverse lookup failed:",term,str(e)[:120])
+        time.sleep(1.0)
     for term in dict.fromkeys(searches):
         time.sleep(1.6)  # respect Wikimedia Commons API throttling
         params = urllib.parse.urlencode({
@@ -72,6 +100,11 @@ def commons_image(query, dest):
             test.verify()
             tmp.replace(dest); used_visual_hashes.add(digest)
             print("VISUAL OK:",page.get("title","")[:100],"relevance",score)
+            if page.get("license"):
+                print("IMAGE CREDIT:",page.get("title","")[:100],
+                      "| license:",page.get("license"),page.get("license_url",""),
+                      "| attribution:",page.get("attribution",""),
+                      "| source:",page.get("landing",""))
             return True
         except Exception:
             try: tmp.unlink(missing_ok=True)
