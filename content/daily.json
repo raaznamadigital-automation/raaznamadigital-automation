@@ -1,49 +1,48 @@
 {
-  "date": "2026-12-03",
-  "title": "क्या Dark Matter बनाता है विशालकाय Black Holes? IIT Bhilai की नई रिसर्च",
-  "narration": "ब्रह्मांड के सबसे बड़े ब्लैक होल इतनी जल्दी इतने विशाल कैसे बन गए? IIT भिलाई के वैज्ञानिकों ने इस रहस्य के लिए एक नया सुराग दिया है—डार्क मैटर। उनकी रिसर्च के मुताबिक, डार्क मैटर खुद ब्लैक होल को खाना नहीं खिलाता। लेकिन उसका गुरुत्वाकर्षण आकाशगंगाओं में गैस को इकट्ठा करने में मदद कर सकता है। यही गैस बाद में ब्लैक होल में गिरकर उसे तेजी से बड़ा कर सकती है। दिलचस्प बात ये है कि बाद में गैस कम पड़ने पर यही प्रक्रिया धीमी भी हो सकती है। यह मॉडल JWST से दिखे रहस्यमय Little Red Dots को समझाने में भी मदद कर सकता है। लेकिन वैज्ञानिकों ने अभी इसे अंतिम जवाब नहीं, एक संभावित व्याख्या बताया है।",
+  "date": "2026-12-04",
+  "title": "सिर्फ ₹25 का पेपर पैच पसीने से बीमारी की स्क्रीनिंग कर सकता है?",
+  "narration": "सोचिए, सिर्फ पच्चीस रुपये का एक पेपर पैच… जो पसीने में मौजूद नमक को देखकर एक गंभीर जेनेटिक बीमारी की स्क्रीनिंग में मदद कर सकता है! मोहाली के Institute of Nano Science and Technology के वैज्ञानिकों ने ऐसा wearable sensor बनाया है। इसमें पसीना सीधे एक खास कागज़ी पैच में जाता है। पैच के अंदर मौजूद केमिकल chloride से प्रतिक्रिया करके रंग बदलता है। पसीने में chloride का स्तर cystic fibrosis की जांच का एक अहम संकेत है। इसकी disposable patch की सामग्री का अनुमानित खर्च पच्चीस रुपये से कम है, जबकि reusable electronic unit अलग से लगभग 2350 रुपये की है। लेकिन ध्यान रहे—यह screening technology है, अपने आप में अंतिम diagnosis नहीं।",
   "scenes": [
     {
-      "caption": "विशालकाय Black Holes इतनी जल्दी कैसे बने?",
-      "visual": "Black hole - Messier 87"
+      "caption": "₹25 से कम का पेपर पैच… बीमारी की स्क्रीनिंग?",
+      "visual": "cystic fibrosis sweat test medical"
     },
     {
-      "caption": "IIT Bhilai की रिसर्च ने दिया नया सुराग: Dark Matter",
-      "visual": "Dark matter simulation"
+      "caption": "मोहाली के INST वैज्ञानिकों का नया wearable sensor",
+      "visual": "Institute of Nano Science and Technology Mohali"
     },
     {
-      "caption": "डार्क मैटर खुद ब्लैक होल को नहीं खिलाता",
-      "visual": "Artist impression of the Black Hole at the heart of M87"
+      "caption": "पसीना सीधे खास कागज़ी पैच में इकट्ठा होता है",
+      "visual": "Whatman filter paper microfluidic paper device"
     },
     {
-      "caption": "उसका गुरुत्वाकर्षण गैस को इकट्ठा कर सकता है",
-      "visual": "Galaxy cluster gravitational lensing"
+      "caption": "Chloride से प्रतिक्रिया पर पैच का रंग बदलता है",
+      "visual": "colorimetric paper sensor chemical test"
     },
     {
-      "caption": "यही गैस ब्लैक होल को तेजी से बड़ा कर सकती है",
-      "visual": "Supermassive black hole accretion disk"
+      "caption": "Disposable patch की सामग्री: ₹25 से कम",
+      "visual": "paper based wearable sensor patch"
     },
     {
-      "caption": "Little Red Dots का रहस्य? अभी जांच जारी है",
-      "visual": "Webb's First Deep Field"
+      "caption": "यह screening है, अंतिम diagnosis नहीं",
+      "visual": "medical laboratory sweat chloride testing"
     }
   ],
-  "description": "ब्रह्मांड के शुरुआती दौर में कुछ सुपरमैसिव ब्लैक होल इतनी तेजी से कैसे बढ़े? IIT Bhilai के astrophysicists की नई रिसर्च एक संभावित जवाब देती है: Dark Matter Halos का गुरुत्वाकर्षण गैस को इकट्ठा करने में मदद कर सकता है, जिससे ब्लैक होल तेजी से बढ़ें। यह मॉडल JWST द्वारा देखे गए रहस्यमय Little Red Dots को समझने का एक रास्ता भी सुझाता है। ध्यान रहे: यह एक वैज्ञानिक मॉडल है, अंतिम रूप से सिद्ध व्याख्या नहीं।\n\nSources:\nPIB, Ministry of Education, 2 Dec 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344864&lang=2&reg=48\nResearch paper (arXiv, revised 28 Nov 2026): https://arxiv.org/abs/2605.16485\nThe Astrophysical Journal DOI: https://doi.org/10.3847/1538-4357/aec252",
+  "description": "मोहाली स्थित Institute of Nano Science and Technology (INST) के वैज्ञानिकों ने पसीने में chloride मापने के लिए wearable paper-based sensor विकसित किया है। इसकी disposable paper patch की अनुमानित material cost ₹25 से कम है; reusable electronic sweat-stimulation unit की अनुमानित component cost लगभग ₹2,350 है। यह cystic fibrosis की screening और sweat-chloride measurement को अधिक सुलभ बनाने की संभावित तकनीक है—इसे अपने आप में अंतिम diagnosis या आम उपयोग के लिए स्वीकृत clinical test न समझें। शिशुओं और अन्य समूहों में उपयोग के लिए अलग clinical evaluation की जरूरत PIB ने भी बताई है।\n\nSources:\nPIB, Ministry of Science & Technology, 3 Dec 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345215&lang=1&reg=1\nPIB Hindi release: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345296&lang=2&reg=48\nResearch publication, Advanced Materials Technologies: https://doi.org/10.1002/admt.71058",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#DarkMatter",
-    "#BlackHole",
-    "#IITBhilai",
-    "#JamesWebbTelescope",
-    "#SpaceMystery",
     "#ScienceFacts",
+    "#MedicalTechnology",
+    "#CysticFibrosis",
+    "#WearableSensor",
+    "#IndianScientists",
     "#HindiShorts"
   ],
   "sources": [
-    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344864&lang=2&reg=48",
-    "https://arxiv.org/abs/2605.16485",
-    "https://doi.org/10.3847/1538-4357/aec252"
+    "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345215&lang=1&reg=1",
+    "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345296&lang=2&reg=48",
+    "https://doi.org/10.1002/admt.71058"
   ],
-  "thumbnail_concept": "A dramatic supermassive black hole with a faint web-like dark-matter halo around a galaxy; bold Hindi text: 'BLACK HOLES का राज़?' Avoid depicting dark matter as directly visible or as feeding material.",
-  "render_revision": "daily-short-2026-12-03-v1"
+  "thumbnail_concept": "Close-up of a small paper patch on a forearm with a visible purple sensing spot, sweat droplet and simple laboratory background; bold Hindi text: '₹25 का SENSOR?'. Make clear it is a research prototype, not a consumer-ready diagnostic kit.",
+  "render_revision": "daily-short-2026-12-04-v1"
 }
