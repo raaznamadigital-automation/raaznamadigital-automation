@@ -1,48 +1,53 @@
 {
-  "date": "2026-12-04",
-  "title": "सिर्फ ₹25 का पेपर पैच पसीने से बीमारी की स्क्रीनिंग कर सकता है?",
-  "narration": "क्या पच्चीस रुपये से कम का पेपर पैच पसीने से बीमारी की स्क्रीनिंग में मदद कर सकता है? मोहाली के वैज्ञानिकों ने ऐसा wearable sensor बनाया है। इसमें पसीना खास कागज़ पर इकट्ठा होता है। मौजूद chloride एक रसायन से प्रतिक्रिया करके रंग बदलता है। पसीने में chloride का स्तर Cystic Fibrosis की जांच का अहम संकेत है। पैच की सामग्री की अनुमानित लागत पच्चीस रुपये से कम है। इलेक्ट्रॉनिक यूनिट अलग है। और याद रखें—यह screening तकनीक है, अंतिम diagnosis नहीं।",
+  "date": "2026-12-05",
+  "title": "असम के कुएँ में मिली 2 सेंटीमीटर की अंधी मछली!",
+  "narration": "असम के एक कुएँ में मिली मछली की लंबाई सिर्फ दो सेंटीमीटर है—और उसकी आँखें ही नहीं हैं! वैज्ञानिकों ने इसका नाम Gitchak nakana रखा। यह नदी या तालाब में नहीं, जमीन के नीचे मौजूद groundwater aquifer में रहती है। रिसर्च में इसे Northeast India की पहली aquifer-dwelling fish बताया गया। कहानी यहीं खत्म नहीं होती—Goalpara के कुओं से एक दूसरी, ईल जैसी नई species Rakthamichthys anchi भी वर्णित हुई। यानी साधारण कुएँ के नीचे भी ऐसी दुनिया छिपी हो सकती है, जिसे हमने अभी ठीक से खोजा ही नहीं।",
   "scenes": [
     {
-      "caption": "₹25 से कम का पेपर पैच… बीमारी की स्क्रीनिंग?",
-      "visual": "cystic fibrosis sweat test medical"
+      "caption": "2 सेंटीमीटर की मछली… और आँखें नहीं!",
+      "visual": "blind subterranean fish Assam research specimen",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-40425-6/MediaObjects/41598_2026_40425_Fig1_HTML.png"
     },
     {
-      "caption": "मोहाली के INST वैज्ञानिकों का नया wearable sensor",
-      "visual": "Institute of Nano Science and Technology Mohali"
+      "caption": "नाम है: Gitchak nakana",
+      "visual": "Gitchak nakana tiny blind loach closeup",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-40425-6/MediaObjects/41598_2026_40425_Fig1_HTML.png"
     },
     {
-      "caption": "पसीना सीधे खास कागज़ी पैच में इकट्ठा होता है",
-      "visual": "Whatman filter paper microfluidic paper device"
+      "caption": "नदी नहीं—जमीन के नीचे का aquifer",
+      "visual": "groundwater aquifer underground habitat cross section",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-40425-6/MediaObjects/41598_2026_40425_Fig2_HTML.png"
     },
     {
-      "caption": "Chloride से प्रतिक्रिया पर पैच का रंग बदलता है",
-      "visual": "colorimetric paper sensor chemical test"
+      "caption": "यह Northeast India की पहली aquifer-dwelling fish है",
+      "visual": "Assam well groundwater discovery researchers",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-40425-6/MediaObjects/41598_2026_40425_Fig2_HTML.png"
     },
     {
-      "caption": "Disposable patch की सामग्री: ₹25 से कम",
-      "visual": "paper based wearable sensor patch"
+      "caption": "Goalpara में मिली दूसरी eel जैसी species",
+      "visual": "Rakthamichthys anchi new subterranean eel Assam",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-40425-6/MediaObjects/41598_2026_40425_Fig1_HTML.png"
     },
     {
-      "caption": "यह screening है, अंतिम diagnosis नहीं",
-      "visual": "medical laboratory sweat chloride testing"
+      "caption": "कुओं के नीचे भी छिपी है अनदेखी दुनिया",
+      "visual": "hidden groundwater biodiversity Assam well",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-40425-6/MediaObjects/41598_2026_40425_Fig2_HTML.png"
     }
   ],
-  "description": "मोहाली स्थित Institute of Nano Science and Technology (INST) के वैज्ञानिकों ने पसीने में chloride मापने के लिए wearable paper-based sensor विकसित किया है। इसकी disposable paper patch की अनुमानित material cost ₹25 से कम है; reusable electronic sweat-stimulation unit की अनुमानित component cost लगभग ₹2,350 है। यह cystic fibrosis की screening और sweat-chloride measurement को अधिक सुलभ बनाने की संभावित तकनीक है—इसे अपने आप में अंतिम diagnosis या आम उपयोग के लिए स्वीकृत clinical test न समझें। शिशुओं और अन्य समूहों में उपयोग के लिए अलग clinical evaluation की जरूरत PIB ने भी बताई है।\n\nSources:\nPIB, Ministry of Science & Technology, 3 Dec 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345215&lang=1&reg=1\nPIB Hindi release: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345296&lang=2&reg=48\nResearch publication, Advanced Materials Technologies: https://doi.org/10.1002/admt.71058",
+  "description": "असम के Goalpara जिले के एक कुएँ से वैज्ञानिकों ने Gitchak nakana नाम की बेहद छोटी, आँखों से रहित loach मछली का वर्णन किया। यह Northeast India की पहली aquifer-dwelling (phreatobitic) fish है। इसी क्षेत्र के कुओं से eel जैसी दूसरी species Rakthamichthys anchi भी वैज्ञानिक रूप से वर्णित हुई। ये खोजें दिखाती हैं कि groundwater ecosystems में अभी बहुत कुछ अनजाना है।\\n\\nResearch sources:\\nScientific Reports (26 Feb 2026), Gitchak nakana: https://www.nature.com/articles/s41598-026-40425-6\\nZootaxa (30 Jul 2026), Rakthamichthys anchi: https://mapress.com/zt/article/view/zootaxa.5857.3.3\\nIndian Express (4 Dec 2026, renewed coverage): https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/nugget-shrub-recorded-1821-new-subterranean-fish-species-assam-upsc-10991063/\\n\\nResearch figures used under the article's CC BY 4.0 licence; attribution: Britz et al., Scientific Reports 16, 7746 (2026).",
   "hashtags": [
     "#RaaznamaOfficial",
+    "#Assam",
+    "#HiddenWorld",
     "#ScienceFacts",
-    "#MedicalTechnology",
-    "#CysticFibrosis",
-    "#WearableSensor",
-    "#IndianScientists",
+    "#NewSpecies",
+    "#IndianScience",
     "#HindiShorts"
   ],
   "sources": [
-    "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345215&lang=1&reg=1",
-    "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345296&lang=2&reg=48",
-    "https://doi.org/10.1002/admt.71058"
+    "https://www.nature.com/articles/s41598-026-40425-6",
+    "https://mapress.com/zt/article/view/zootaxa.5857.3.3",
+    "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/nugget-shrub-recorded-1821-new-subterranean-fish-species-assam-upsc-10991063/"
   ],
-  "thumbnail_concept": "Close-up of a small paper patch on a forearm with a visible purple sensing spot, sweat droplet and simple laboratory background; bold Hindi text: '₹25 का SENSOR?'. Make clear it is a research prototype, not a consumer-ready diagnostic kit.",
-  "render_revision": "daily-short-2026-12-04-v3-openverse-fallback"
+  "thumbnail_concept": "Macro close-up of the translucent reddish Gitchak nakana from the research figure, dramatic dark groundwater well background, bold Hindi text: '2 CM की अंधी मछली!' Small label: 'असम के कुएँ में'. Avoid suggesting it was found this week."
 }
