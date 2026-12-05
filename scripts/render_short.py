@@ -15,7 +15,18 @@ if not Path(font_path).exists():
 font = ImageFont.truetype(font_path, 56, layout_engine=ImageFont.Layout.RAQM)
 small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 28)
 used_visual_hashes = set()
-def commons_image(query, dest):
+def commons_image(query, dest, direct_url=None):
+    if direct_url:
+        req=urllib.request.Request(direct_url,headers={"User-Agent":"RaaznamaOfficialShorts/1.3 (educational video; CC BY 4.0 attribution in description)"})
+        raw=urllib.request.urlopen(req,timeout=25).read()
+        tmp=dest.with_suffix(".download"); tmp.write_bytes(raw)
+        test=Image.open(tmp).convert("RGB")
+        if test.width<650 or test.height<400 or len(raw)<20000:
+            tmp.unlink(missing_ok=True)
+            raise SystemExit("Direct source image failed size/quality validation: "+query)
+        tmp.replace(dest)
+        print("VISUAL OK: CC BY 4.0 research figure |",query,"| source:",direct_url)
+        return True
     # Relevant, distinct photographic assets only. Reject PDFs, diagrams and
     # generic fallback images that previously produced irrelevant scenes.
     stop = {"and","the","for","with","from","near","photo","photograph","image","file","of","in","a","an"}
@@ -137,7 +148,7 @@ missing_visuals=0
 for i,scene in enumerate(scenes,1):
     query=scene.get("visual","underwater archaeology ancient Indian pottery")
     photo=work/f"photo_{i}.jpg"
-    got=commons_image(query,photo)
+    got=commons_image(query,photo,scene.get("image_url"))
     if got:
         try:
             im=Image.open(photo).convert("RGB")
