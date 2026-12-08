@@ -25,7 +25,7 @@ def commons_image(query, dest, direct_url=None):
             tmp.unlink(missing_ok=True)
             raise SystemExit("Direct source image failed size/quality validation: "+query)
         tmp.replace(dest)
-        print("VISUAL OK: CC BY 4.0 research figure |",query,"| source:",direct_url)
+        print("VISUAL OK: NASA source image |",query,"| source:",direct_url)
         return True
     # Relevant, distinct photographic assets only. Reject PDFs, diagrams and
     # generic fallback images that previously produced irrelevant scenes.
@@ -134,13 +134,17 @@ def wrap(draw, text, fnt, maxw):
     if line: lines.append(line)
     return lines
 audio=work/"voice.mp3"
-# Natural Hindi neural voice; free Edge TTS endpoint, no vidIQ credits or paid AI credits.
-subprocess.run([
+# Try free neural Hindi TTS first; if its websocket is unavailable, fall back to local eSpeak NG.
+tts=subprocess.run([
     sys.executable,"-m","edge_tts",
     "--voice","hi-IN-MadhurNeural",
     "--rate","-5%","--volume","+8%",
     "--text",narration,"--write-media",str(audio)
-],check=True)
+],check=False)
+if tts.returncode != 0 or not audio.exists() or audio.stat().st_size < 10000:
+    audio=work/"voice.wav"
+    subprocess.run(["espeak-ng","-v","hi","-s","145","-w",str(audio),narration],check=True)
+    print("AUDIO FALLBACK: local eSpeak NG Hindi voice")
 dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(audio)],text=True).strip())
 if not 30 <= dur <= 60: raise SystemExit(f"Voiceover is {dur:.1f}s; target 30–60s.")
 slides=[]
