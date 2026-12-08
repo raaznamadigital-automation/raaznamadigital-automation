@@ -17,7 +17,7 @@ jobs:
       - name: Install free rendering tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-noto-core
+          sudo apt-get install -y ffmpeg fonts-noto-core espeak-ng
           python3 -m pip install --user pillow edge-tts
       - name: Render vertical Hindi Short
         run: |
