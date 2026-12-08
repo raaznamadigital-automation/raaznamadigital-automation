@@ -1,47 +1,53 @@
 {
-  "date": "2026-12-07",
-  "title": "आज पृथ्वी का 7 महीने का मेहमान जा रहा है—1878 की भविष्यवाणी सच?",
-  "narration": "आज एक छोटा अंतरिक्ष-पत्थर पृथ्वी के पास अपनी सात महीने की मेहमाननवाज़ी खत्म कर रहा है। इसका नाम है 2026 QQ8। करीब डेढ़ मीटर का यह प्राकृतिक asteroid 26 अप्रैल से 7 दिसंबर तक पृथ्वी के गुरुत्वाकर्षण से बंधा रहा। लेकिन क्या यह सचमुच हमारी दूसरी चांदनी था? वैज्ञानिक इसे temporary captured flyby कहते हैं—क्योंकि एक orbital definition के मुताबिक इसने पृथ्वी के चारों ओर पूरा चक्कर नहीं लगाया। इसकी सबसे दिलचस्प बात दूसरी है: इसकी राह 1878 में बताई गई ‘orbit of maximum lunation’ से मिलती-जुलती है। शोधकर्ताओं के मुताबिक यह उस पुराने विचार का पहला observational evidence हो सकता है। यानी कभी-कभी अंतरिक्ष की सबसे बड़ी कहानी एक छोटे से पत्थर में छिपी होती है।",
+  "date": "2026-12-08",
+  "title": "NASA की नई तस्वीर में 10 अरब पिक्सल! ब्रह्मांड का ऐसा नज़ारा पहले नहीं देखा",
+  "narration": "NASA ने अपने नए Roman Space Telescope की पहली तस्वीरें जारी की हैं—और सबसे बड़ी तस्वीर में हैं दस अरब से भी ज़्यादा pixels! लेकिन असली कमाल सिर्फ तस्वीर का आकार नहीं है। इस टेलीस्कोप ने Carina Nebula का एक विशाल हिस्सा सिर्फ नौ घंटे में कैद किया। पुराने टेलीस्कोप को इसी तरह का दृश्य लेने में एक महीने से ज़्यादा लग सकता था। Orion Nebula की तस्वीर भी सिर्फ दस घंटे में बनी, जबकि पहले इसमें कई हफ्ते लगते। Roman की खासियत है—एक साथ बहुत बड़ा आसमानी इलाका और बारीक detail देखना। इसकी एक दूसरी तकनीक चमकते तारे की रोशनी दबाकर उसके आसपास के बेहद धुंधले ग्रहों को देखने की दिशा में काम करती है। यानी अगली बड़ी खोज किसी दूर के ग्रह की भी हो सकती है।",
   "scenes": [
     {
-      "caption": "7 महीने का मेहमान… आज पृथ्वी से विदा!",
-      "visual": "asteroid near Earth space NASA illustration"
+      "caption": "NASA की पहली Roman तस्वीरें—10 अरब से ज्यादा pixels!",
+      "visual": "NASA Roman Carina Nebula image",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=1024"
     },
     {
-      "caption": "नाम: 2026 QQ8 | छोटा प्राकृतिक asteroid",
-      "visual": "small asteroid rocky space object illustration"
+      "caption": "Carina Nebula का विशाल हिस्सा सिर्फ 9 घंटे में",
+      "visual": "NASA Roman Carina Nebula close view",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=1024"
     },
     {
-      "caption": "26 अप्रैल से 7 दिसंबर तक पृथ्वी के गुरुत्वाकर्षण में",
-      "visual": "Earth asteroid orbital trajectory diagram"
+      "caption": "Orion Nebula: 10 घंटे में पूरी तस्वीर",
+      "visual": "NASA Roman Orion Nebula",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/orion-crop.jpg?w=1024"
     },
     {
-      "caption": "क्या यह हमारी दूसरी चांदनी थी?",
-      "visual": "Earth Moon small asteroid comparison space illustration"
+      "caption": "Milky Way के केंद्र में 30 करोड़ तारे",
+      "visual": "NASA Roman Milky Way galactic center",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/galactic-center-crop.jpg?w=1024"
     },
     {
-      "caption": "वैज्ञानिकों में बहस: minimoon या temporary flyby?",
-      "visual": "asteroid Earth orbit scientific diagram"
+      "caption": "800 million light-years दूर galaxy cluster",
+      "visual": "NASA Roman Abell 3128 galaxy cluster",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/abell3128-crop.jpg?w=1024"
     },
     {
-      "caption": "इसकी राह 1878 की एक orbital prediction से मिलती है",
-      "visual": "George William Hill astronomer historical portrait astronomy"
+      "caption": "तारे की चमक दबाकर ग्रह खोजने की नई तकनीक",
+      "visual": "NASA Roman Fornax A galaxy image",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/fornax-a-crop.jpg?w=1024"
     }
   ],
-  "description": "Asteroid 2026 QQ8 लगभग 225 दिनों तक (26 April–7 December 2026) पृथ्वी के गुरुत्वाकर्षण से अस्थायी रूप से बंधा रहा। वैज्ञानिक अध्ययन इसे temporary captured flyby बताता है; ‘minimoon’ की परिभाषा इस बात पर निर्भर करती है कि orbit को किस reference frame से मापा जाए। इसकी unusual trajectory 1878 में George William Hill द्वारा प्रस्तावित ‘orbit of maximum lunation’ से मिलती-जुलती है। यह शोध अभी arXiv preprint है, peer-reviewed publication नहीं।\n\nPrimary research (temporary capture and Hill orbit): https://arxiv.org/abs/2611.27770\nObservational characterization and alternative 3D-path criterion: https://arxiv.org/abs/2611.31213\nScience coverage: https://www.iflscience.com/earths-latest-minimoon-stuck-around-for-7-months-in-an-orbit-predicted-way-back-in-1878-85287\n\n#RaaznamaOfficial #SpaceMystery #Asteroid #2026QQ8 #Astronomy #ScienceHindi #HindiShorts",
+  "description": "NASA ने 7 December 2026 को Nancy Grace Roman Space Telescope की पहली सात views जारी कीं। सबसे बड़ी image में 10 billion से अधिक pixels हैं। Roman ने Carina Nebula का mini-mosaic 9 घंटे में बनाया; समान क्षेत्र और resolution में दूसरे telescopes को एक महीने से अधिक लग सकता था। Orion Nebula की तस्वीर 10 घंटे में बनी, जबकि पुराने observations में कुछ सप्ताह लगते। Roman का coronagraph host star की तेज रोशनी दबाकर उसके आसपास के faint planets को सीधे image करने की तकनीक का परीक्षण कर रहा है। यह अभी commissioning phase में है; full science operations 2027 की शुरुआत में अपेक्षित हैं.\n\nPrimary source: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA image gallery: https://science.nasa.gov/mission/roman-space-telescope/first-images/\nNASA/JPL coverage: https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\n\n#RaaznamaOfficial #NASA #RomanSpaceTelescope #SpaceDiscovery #Astronomy #ScienceHindi #HindiShorts",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#SpaceMystery",
-    "#Asteroid",
-    "#2026QQ8",
+    "#NASA",
+    "#RomanSpaceTelescope",
+    "#SpaceDiscovery",
     "#Astronomy",
     "#ScienceHindi",
     "#HindiShorts"
   ],
   "sources": [
-    "https://arxiv.org/abs/2611.27770",
-    "https://arxiv.org/abs/2611.31213",
-    "https://www.iflscience.com/earths-latest-minimoon-stuck-around-for-7-months-in-an-orbit-predicted-way-back-in-1878-85287"
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+    "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
   ],
-  "thumbnail_concept": "Dramatic but clearly illustrative view of Earth with a small rocky asteroid passing nearby; large Hindi text: ‘7 महीने का मेहमान!’ Small subtitle: ‘आज लौट रहा है?’ Do not depict it as a permanent second moon or imply an impact threat."
+  "thumbnail_concept": "Use NASA's Carina Nebula image as the full background. Add a small telescope silhouette and large Hindi text: '10 अरब PIXELS!' Secondary line: 'NASA की नई तस्वीरें'. Do not imply the images show newly discovered life or confirmed planets."
 }
