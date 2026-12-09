@@ -1,53 +1,49 @@
 {
-  "date": "2026-12-08",
-  "title": "NASA की नई तस्वीर में 10 अरब पिक्सल! ब्रह्मांड का ऐसा नज़ारा पहले नहीं देखा",
-  "narration": "NASA ने अपने नए Roman Space Telescope की पहली तस्वीरें जारी की हैं—और सबसे बड़ी तस्वीर में हैं दस अरब से भी ज़्यादा pixels! लेकिन असली कमाल सिर्फ तस्वीर का आकार नहीं है। इस टेलीस्कोप ने Carina Nebula का एक विशाल हिस्सा सिर्फ नौ घंटे में कैद किया। पुराने टेलीस्कोप को इसी तरह का दृश्य लेने में एक महीने से ज़्यादा लग सकता था। Orion Nebula की तस्वीर भी सिर्फ दस घंटे में बनी, जबकि पहले इसमें कई हफ्ते लगते। Roman की खासियत है—एक साथ बहुत बड़ा आसमानी इलाका और बारीक detail देखना। इसकी एक दूसरी तकनीक चमकते तारे की रोशनी दबाकर उसके आसपास के बेहद धुंधले ग्रहों को देखने की दिशा में काम करती है। यानी अगली बड़ी खोज किसी दूर के ग्रह की भी हो सकती है।",
+  "date": "2026-12-09",
+  "title": "लक्षद्वीप के समंदर में 35 मीटर नीचे मिली नई नीली-बैंगनी मूंगे की प्रजाति!",
+  "narration": "समंदर की सतह से पैंतीस मीटर नीचे, लक्षद्वीप के पास, वैज्ञानिकों को मिला एक ऐसा मूंगा जिसे पहले यहां दर्ज ही नहीं किया गया था! इसका नाम है Blastomussa angularis। इसका रंग बैंगनी से नीला है और किनारों पर हरे निशान दिखाई देते हैं। Zoological Survey of India के वैज्ञानिकों ने इसे Bangaram Island के पास underwater surveys में दर्ज किया। ये surveys 2019 से 2020 के बीच हुए थे, लेकिन इसकी नई species के रूप में वैज्ञानिक पहचान अब चर्चा में आई है। इसकी पहचान सिर्फ रंग से नहीं हुई—मूंगे की कंकालीय बनावट, खासकर कोणीय corallites और septa जैसे हिस्सों का अध्ययन किया गया। अब इस genus की छह जीवित species दुनिया में और तीन भारत में दर्ज हैं। यानी लक्षद्वीप की गहरी reef दुनिया में अभी और राज छिपे हो सकते हैं।",
   "scenes": [
     {
-      "caption": "NASA की पहली Roman तस्वीरें—10 अरब से ज्यादा pixels!",
-      "visual": "NASA Roman Carina Nebula image",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=1024"
+      "caption": "35 मीटर नीचे मिली नई coral species!",
+      "visual": "Blastomussa angularis coral specimen Bangaram Lakshadweep",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/IMG-20261208-WA0020_20261208124454_aa0cb7.jpg"
     },
     {
-      "caption": "Large Magellanic Cloud में 1 से 1.5 करोड़ तारे कैद",
-      "visual": "NASA Roman Large Magellanic Cloud core",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/lmc-crop.jpg?w=1024"
+      "caption": "नाम है: Blastomussa angularis",
+      "visual": "Blastomussa angularis coral close up official ZSI Lakshadweep",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/IMG-20261208-WA0019_20261208124511_932295.jpg"
     },
     {
-      "caption": "Orion Nebula: 10 घंटे में पूरी तस्वीर",
-      "visual": "NASA Roman Orion Nebula",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/orion-crop.jpg?w=1024"
+      "caption": "रंग: बैंगनी-नीला, किनारों पर हरा",
+      "visual": "Lakshadweep underwater coral reef close up"
     },
     {
-      "caption": "Milky Way के केंद्र में 30 करोड़ तारे",
-      "visual": "NASA Roman Milky Way galactic center",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/galactic-center-crop.jpg?w=1024"
+      "caption": "Bangaram Island के पास 35 मीटर गहराई",
+      "visual": "Bangaram Island Lakshadweep underwater reef scuba"
     },
     {
-      "caption": "800 million light-years दूर galaxy cluster",
-      "visual": "NASA Roman Abell 3128 galaxy cluster",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/abell3128-crop.jpg?w=1024"
+      "caption": "पहचान हुई coral skeleton की बनावट से",
+      "visual": "stony coral corallite septa macro underwater photograph"
     },
     {
-      "caption": "तारे की चमक दबाकर ग्रह खोजने की नई तकनीक",
-      "visual": "NASA Roman Fornax A galaxy image",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/fornax-a-crop.jpg?w=1024"
+      "caption": "अब genus की 6 species दुनिया में, 3 भारत में",
+      "visual": "Lakshadweep coral reef biodiversity underwater tropical fish"
     }
   ],
-  "description": "NASA ने 7 December 2026 को Nancy Grace Roman Space Telescope की पहली सात views जारी कीं। सबसे बड़ी image में 10 billion से अधिक pixels हैं। Roman ने Carina Nebula का mini-mosaic 9 घंटे में बनाया; समान क्षेत्र और resolution में दूसरे telescopes को एक महीने से अधिक लग सकता था। Orion Nebula की तस्वीर 10 घंटे में बनी, जबकि पुराने observations में कुछ सप्ताह लगते। Roman का coronagraph host star की तेज रोशनी दबाकर उसके आसपास के faint planets को सीधे image करने की तकनीक का परीक्षण कर रहा है। यह अभी commissioning phase में है; full science operations 2027 की शुरुआत में अपेक्षित हैं.\n\nPrimary source: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA image gallery: https://science.nasa.gov/mission/roman-space-telescope/first-images/\nNASA/JPL coverage: https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\n\n#RaaznamaOfficial #NASA #RomanSpaceTelescope #SpaceDiscovery #Astronomy #ScienceHindi #HindiShorts",
+  "description": "लक्षद्वीप के Bangaram Island के पास 35 मीटर की गहराई पर Zoological Survey of India के वैज्ञानिकों ने Blastomussa angularis नाम की नई stony coral species का औपचारिक वर्णन किया है। इसका रंग violet-to-blue है और septal margins हरे हैं। इसकी पहचान corallites और septa सहित skeletal morphology के आधार पर की गई। इस genus की recognised living species अब दुनिया में छह और भारत में तीन हैं। ध्यान दें: underwater surveys 2019–2020 में हुए थे; वैज्ञानिक पेपर 10 October 2026 को प्रकाशित हुआ और PIB ने 8 December 2026 को इसकी जानकारी दी।\n\nPrimary source (PIB): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346914&lang=2&reg=48\nPeer-reviewed research (Cambridge University Press): https://doi.org/10.1017/S0025315426101659\nResearch article: https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/description-of-the-zooxanthellate-scleractinian-coral-blastomussa-angularis-sp-nov-from-lakshadweep-india/7802CE36FBD4D942A0234E957E17CBB1\n\n#RaaznamaOfficial #Lakshadweep #NewSpecies #CoralReef #MarineBiodiversity #ScienceHindi #HindiShorts",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#NASA",
-    "#RomanSpaceTelescope",
-    "#SpaceDiscovery",
-    "#Astronomy",
+    "#Lakshadweep",
+    "#NewSpecies",
+    "#CoralReef",
+    "#MarineBiodiversity",
     "#ScienceHindi",
     "#HindiShorts"
   ],
   "sources": [
-    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-    "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
-    "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346914&lang=2&reg=48",
+    "https://doi.org/10.1017/S0025315426101659",
+    "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/description-of-the-zooxanthellate-scleractinian-coral-blastomussa-angularis-sp-nov-from-lakshadweep-india/7802CE36FBD4D942A0234E957E17CBB1"
   ],
-  "thumbnail_concept": "Use NASA's Carina Nebula image as the full background. Add a small telescope silhouette and large Hindi text: '10 अरब PIXELS!' Secondary line: 'NASA की नई तस्वीरें'. Do not imply the images show newly discovered life or confirmed planets."
+  "thumbnail_concept": "Use one official PIB underwater photograph as the main background. Add a bright magnified circular crop of the coral and large Hindi text: '35 मीटर नीचे नई प्रजाति!' Secondary line: 'लक्षद्वीप का छिपा खजाना'. Do not imply that the generic reef photos are photographs of Blastomussa angularis."
 }
