@@ -1,50 +1,49 @@
 {
-  "date": "2026-12-10",
-  "title": "कच्छ के पत्थर जैसे रेज़िन में कैद मिला लाखों साल पुराना फूल!",
-  "narration": "गुजरात के कच्छ में वैज्ञानिकों को मिला एक ऐसा फूल, जो अब दुनिया में मौजूद ही नहीं! इसका नाम है Umarsaria asahnii। यह Middle Eocene दौर के amber यानी पेड़ के पुराने जम चुके resin में सुरक्षित मिला। हैरानी की बात ये है कि फूल और फल की बारीक बनावट देखकर भी इसे किसी आज के पौधे के genus में फिट नहीं किया जा सका। वैज्ञानिकों ने amber को काटने के बजाय high-resolution X-ray micro-CT से अंदर की संरचना की तस्वीरें बनाईं। इससे पता चला कि इसका रिश्ता Malvaceae यानी cotton और hibiscus वाले plant family से सबसे करीब है, लेकिन यह अपनी अलग extinct lineage है। एक छोटा-सा fossil, भारत के प्राचीन पौधों के इतिहास की नई खिड़की खोल रहा है।",
+  "date": "2026-12-11",
+  "title": "AI ने 5 घंटे में खोजा Pluto से भी दूर छिपा नया ग्रह?",
+  "narration": "एक AI ने सिर्फ पाँच घंटे में अंतरिक्ष के पुराने डेटा में छिपी एक नई दुनिया खोजने में मदद की! यह Planet Nine नहीं है, बल्कि TESS TNO-2 नाम का एक संभावित dwarf planet है। इसकी अनुमानित चौड़ाई 700 से 900 किलोमीटर हो सकती है—Pluto के व्यास का करीब एक-तिहाई। Toronto के PhD शोधार्थी Nolan Koblischke ने Claude की मदद से NASA के TESS telescope की पुरानी तस्वीरें खंगालीं। AI ने तस्वीरों को अलग-अलग रास्तों के हिसाब से जोड़कर धुंधले object को खोजा। फिर Pan-STARRS और Subaru telescope के पुराने observations में भी इसकी जगह मिलाई गई। लेकिन ठहरिए—यह अभी officially confirmed dwarf planet नहीं है। असली सवाल है: पुराने telescope data में ऐसी और कितनी दुनिया छिपी हैं?",
   "scenes": [
     {
-      "caption": "कच्छ के amber में कैद मिला विलुप्त फूल!",
-      "visual": "Umarsaria asahnii fossil flower amber Kutch Gujarat BSIP",
-      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261209163630_62d558.jpg"
+      "caption": "AI ने 5 घंटे में खोजा अंतरिक्ष का छिपा उम्मीदवार!",
+      "visual": "trans neptunian object dwarf planet candidate telescope astronomy deep space"
     },
     {
-      "caption": "नाम: Umarsaria asahnii",
-      "visual": "Umarsaria asahnii flower fossil amber specimen micro CT",
-      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261209163643_c18a23.jpg"
+      "caption": "नाम: TESS TNO-2 — अभी एक candidate",
+      "visual": "TESS space telescope NASA satellite in orbit"
     },
     {
-      "caption": "यह Middle Eocene amber में सुरक्षित मिला",
-      "visual": "Eocene amber fossilised tree resin Kutch Gujarat macro photograph"
+      "caption": "अनुमानित आकार: 700–900 किलोमीटर",
+      "visual": "Pluto dwarf planet realistic space illustration"
     },
     {
-      "caption": "Micro-CT ने बिना काटे दिखाया अंदर का ढांचा",
-      "visual": "X ray micro computed tomography amber fossil plant specimen"
+      "caption": "पुरानी TESS तस्वीरों को जोड़कर खोज",
+      "visual": "TESS telescope star field astronomical image archive"
     },
     {
-      "caption": "करीबी रिश्ता Malvaceae परिवार से",
-      "visual": "Malvaceae hibiscus cotton flower botanical close up"
+      "caption": "Pan-STARRS और Subaru data से दोबारा जांच",
+      "visual": "Subaru telescope Mauna Kea observatory night"
     },
     {
-      "caption": "लेकिन यह आज के किसी genus में फिट नहीं होता",
-      "visual": "ancient extinct flowering plant fossil reconstruction botanical illustration"
+      "caption": "अभी आधिकारिक पुष्टि बाकी है",
+      "visual": "trans neptunian objects solar system outer planets illustration"
     }
   ],
-  "description": "कच्छ, गुजरात के Umarsar lignites से मिले Middle Eocene amber में संरक्षित फूल और फल के आधार पर वैज्ञानिकों ने Umarsaria asahnii नाम का नया extinct genus और species वर्णित किया है। Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow की टीम ने high-resolution X-ray micro-computed tomography (micro-CT) से amber के भीतर floral और fruit structures का अध्ययन किया। इसकी closest affinity Malvaceae family से है, लेकिन यह किसी living genus या subfamily में साफ तौर पर फिट नहीं होता। शोध International Journal of Plant Sciences में प्रकाशित हुआ।\n\nOfficial PIB release (9 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347506&lang=1&reg=3\nPeer-reviewed research: https://doi.org/10.1086/741477\nJournal article: https://www.journals.uchicago.edu/doi/full/10.1086/741477\n\n#RaaznamaOfficial #Kutch #Gujarat #Fossil #Amber #PlantEvolution #ScienceHindi #HindiShorts",
+  "description": "एक astrophysics PhD researcher ने Claude AI की मदद से सार्वजनिक telescope archives में TESS TNO-2 नाम का संभावित trans-Neptunian dwarf-planet candidate खोजने में मदद ली। इसकी अनुमानित चौड़ाई 700–900 km है। Candidate को TESS, Pan-STARRS, Zwicky Transient Facility और Subaru observations से जांचा गया। जरूरी सावधानी: यह अभी officially confirmed dwarf planet नहीं है और संबंधित खोज का विवरण peer-reviewed confirmation के बजाय preprint/अनुसंधानकर्ता के विवरण पर आधारित है।\n\nAnthropic research (8 Dec 2026): https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nPeer-reviewed नहीं, arXiv preprint (13 Nov 2026): https://arxiv.org/abs/2611.18452\nIndian Express (10 Dec 2026): https://indianexpress.com/article/technology/science/phd-student-anthropic-claude-ai-dwarf-planet-discovery-10998167/\nSpace.com (10 Dec 2026): https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours\n\n#RaaznamaOfficial #AI #DwarfPlanet #SpaceDiscovery #NASA #Astronomy #ScienceHindi #HindiShorts",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#Kutch",
-    "#Gujarat",
-    "#Fossil",
-    "#Amber",
-    "#PlantEvolution",
+    "#AI",
+    "#DwarfPlanet",
+    "#SpaceDiscovery",
+    "#NASA",
+    "#Astronomy",
     "#ScienceHindi",
     "#HindiShorts"
   ],
   "sources": [
-    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347506&lang=1&reg=3",
-    "https://doi.org/10.1086/741477",
-    "https://www.journals.uchicago.edu/doi/full/10.1086/741477"
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "https://arxiv.org/abs/2611.18452",
+    "https://indianexpress.com/article/technology/science/phd-student-anthropic-claude-ai-dwarf-planet-discovery-10998167/",
+    "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours"
   ],
-  "thumbnail_concept": "Use the official PIB image showing the fossil flower and its micro-CT views as the main visual. Large Hindi text: 'AMBER में कैद 1 प्राचीन फूल!' Secondary text: 'कच्छ का विलुप्त पौधा'. Clearly label any reconstructed plant image as an artistic reconstruction."
+  "thumbnail_concept": "Use a scientifically labelled illustrative image of a small icy trans-Neptunian object against a star field, plus a subtle AI/data-search motif. Large Hindi text: 'AI ने खोजी नई दुनिया?' Add small label: 'अभी candidate'. Do not depict this as a confirmed photograph of the object."
 }
