@@ -1,49 +1,48 @@
 {
-  "date": "2026-12-11",
-  "title": "AI ने 5 घंटे में खोजा Pluto से भी दूर छिपा नया ग्रह?",
-  "narration": "एक AI ने सिर्फ पाँच घंटे में अंतरिक्ष के पुराने डेटा में छिपी एक नई दुनिया खोजने में मदद की! यह Planet Nine नहीं है, बल्कि TESS TNO-2 नाम का एक संभावित dwarf planet है। इसकी अनुमानित चौड़ाई 700 से 900 किलोमीटर हो सकती है—Pluto के व्यास का करीब एक-तिहाई। Toronto के PhD शोधार्थी Nolan Koblischke ने Claude की मदद से NASA के TESS telescope की पुरानी तस्वीरें खंगालीं। AI ने तस्वीरों को अलग-अलग रास्तों के हिसाब से जोड़कर धुंधले object को खोजा। फिर Pan-STARRS और Subaru telescope के पुराने observations में भी इसकी जगह मिलाई गई। लेकिन ठहरिए—यह अभी officially confirmed dwarf planet नहीं है। असली सवाल है: पुराने telescope data में ऐसी और कितनी दुनिया छिपी हैं?",
+  "date": "2026-12-12",
+  "title": "भारत की Matsya-6000 पनडुब्बी 503 मीटर नीचे पहुँची—अगला लक्ष्य 6,000 मीटर!",
+  "narration": "भारत की अपनी deep-sea पनडुब्बी समुद्र में 503 मीटर नीचे तक पहुंच गई! इसका नाम है Matsya-6000। Bay of Bengal में इसका uncrewed open-ocean trial सफल रहा—यानी इस परीक्षण में कोई इंसान अंदर नहीं था। इसे Chennai के National Institute of Ocean Technology ने Samudrayaan Mission के तहत विकसित किया है। इसका असली लक्ष्य है तीन वैज्ञानिकों को समुद्र की सतह से 6,000 मीटर नीचे ले जाना। लेकिन 503 मीटर अभी शुरुआती पड़ाव है, मंजिल नहीं। इस परीक्षण ने असली समुद्री हालात में इसके सिस्टम जांचने की दिशा में अहम कदम दिखाया। अब सवाल है—भारत गहरे समंदर के कितने राज खोज पाएगा?",
   "scenes": [
     {
-      "caption": "AI ने 5 घंटे में खोजा अंतरिक्ष का छिपा उम्मीदवार!",
-      "visual": "trans neptunian object dwarf planet candidate telescope astronomy deep space"
+      "caption": "भारत की पनडुब्बी 503 मीटर नीचे पहुंची!",
+      "visual": "Matsya 6000 Samudrayaan submersible NIOT India"
     },
     {
-      "caption": "नाम: TESS TNO-2 — अभी एक candidate",
-      "visual": "TESS space telescope NASA satellite in orbit"
+      "caption": "नाम है: Matsya-6000",
+      "visual": "Matsya 6000 spherical submersible National Institute Ocean Technology"
     },
     {
-      "caption": "अनुमानित आकार: 700–900 किलोमीटर",
-      "visual": "Pluto dwarf planet realistic space illustration"
+      "caption": "Bay of Bengal में uncrewed sea trial",
+      "visual": "Bay of Bengal research vessel ocean sea trial"
     },
     {
-      "caption": "पुरानी TESS तस्वीरों को जोड़कर खोज",
-      "visual": "TESS telescope star field astronomical image archive"
+      "caption": "इस परीक्षण में कोई इंसान अंदर नहीं था",
+      "visual": "uncrewed underwater submersible sea trial deep ocean"
     },
     {
-      "caption": "Pan-STARRS और Subaru data से दोबारा जांच",
-      "visual": "Subaru telescope Mauna Kea observatory night"
+      "caption": "मंजिल: 3 वैज्ञानिकों को 6,000 मीटर नीचे ले जाना",
+      "visual": "deep sea submersible underwater ocean exploration"
     },
     {
-      "caption": "अभी आधिकारिक पुष्टि बाकी है",
-      "visual": "trans neptunian objects solar system outer planets illustration"
+      "caption": "503 मीटर शुरुआत है—असली चुनौती बाकी!",
+      "visual": "deep ocean abyss underwater marine exploration"
     }
   ],
-  "description": "एक astrophysics PhD researcher ने Claude AI की मदद से सार्वजनिक telescope archives में TESS TNO-2 नाम का संभावित trans-Neptunian dwarf-planet candidate खोजने में मदद ली। इसकी अनुमानित चौड़ाई 700–900 km है। Candidate को TESS, Pan-STARRS, Zwicky Transient Facility और Subaru observations से जांचा गया। जरूरी सावधानी: यह अभी officially confirmed dwarf planet नहीं है और संबंधित खोज का विवरण peer-reviewed confirmation के बजाय preprint/अनुसंधानकर्ता के विवरण पर आधारित है।\n\nAnthropic research (8 Dec 2026): https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nPeer-reviewed नहीं, arXiv preprint (13 Nov 2026): https://arxiv.org/abs/2611.18452\nIndian Express (10 Dec 2026): https://indianexpress.com/article/technology/science/phd-student-anthropic-claude-ai-dwarf-planet-discovery-10998167/\nSpace.com (10 Dec 2026): https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours\n\n#RaaznamaOfficial #AI #DwarfPlanet #SpaceDiscovery #NASA #Astronomy #ScienceHindi #HindiShorts",
+  "description": "भारत की स्वदेशी मानव-युक्त वैज्ञानिक पनडुब्बी Matsya-6000 ने Bay of Bengal में uncrewed open-ocean trials के दौरान 503 मीटर की गहराई तक पहुंच बनाई। यह परीक्षण Samudrayaan Mission के तहत हुआ। Chennai स्थित National Institute of Ocean Technology (NIOT) द्वारा विकसित यह submersible भविष्य में तीन वैज्ञानिकों को 6,000 मीटर गहराई तक ले जाने के लिए design की गई है। ध्यान दें: 503 मीटर का यह परीक्षण uncrewed था—इसमें कोई इंसान सवार नहीं था।\n\nSources:\nNews On AIR (12 Dec 2026): https://newsonair.gov.in/indias-indigenous-human-scientific-submersible-matsya-6000-successfully-completes-uncrewed-open-ocean-trials-in-bay-of-bengal/\nIndia Today (11 Dec 2026): https://www.indiatoday.in/science/story/indias-samudrayaan-aces-first-uncrewed-open-ocean-trial-with-dive-into-bay-of-bengal-3059035-2026-12-11\nThe Tribune (11 Dec 2026): https://www.tribuneindia.com/news/defence/indias-submersible-clears-first-open-ocean-trial-dives-to-503-metres-in-bay-of-bengal/\n\n#RaaznamaOfficial #Matsya6000 #Samudrayaan #DeepOceanMission #IndianScience #OceanExploration #ScienceHindi #HindiShorts",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#AI",
-    "#DwarfPlanet",
-    "#SpaceDiscovery",
-    "#NASA",
-    "#Astronomy",
+    "#Matsya6000",
+    "#Samudrayaan",
+    "#DeepOceanMission",
+    "#IndianScience",
+    "#OceanExploration",
     "#ScienceHindi",
     "#HindiShorts"
   ],
   "sources": [
-    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-    "https://arxiv.org/abs/2611.18452",
-    "https://indianexpress.com/article/technology/science/phd-student-anthropic-claude-ai-dwarf-planet-discovery-10998167/",
-    "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours"
+    "https://newsonair.gov.in/indias-indigenous-human-scientific-submersible-matsya-6000-successfully-completes-uncrewed-open-ocean-trials-in-bay-of-bengal/",
+    "https://www.indiatoday.in/science/story/indias-samudrayaan-aces-first-uncrewed-open-ocean-trial-with-dive-into-bay-of-bengal-3059035-2026-12-11",
+    "https://www.tribuneindia.com/news/defence/indias-submersible-clears-first-open-ocean-trial-dives-to-503-metres-in-bay-of-bengal/"
   ],
-  "thumbnail_concept": "Use a scientifically labelled illustrative image of a small icy trans-Neptunian object against a star field, plus a subtle AI/data-search motif. Large Hindi text: 'AI ने खोजी नई दुनिया?' Add small label: 'अभी candidate'. Do not depict this as a confirmed photograph of the object."
+  "thumbnail_concept": "Use a verified photograph of the Matsya-6000 submersible (not a generic submarine). Add an ocean-depth scale and bold Hindi text: '503 मीटर नीचे!' Smaller text: 'लक्ष्य 6,000 मीटर'. Label any illustrative deep-ocean background as artwork."
 }
