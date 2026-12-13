@@ -17,8 +17,28 @@ small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 28
 used_visual_hashes = set()
 def commons_image(query, dest, direct_url=None):
     if direct_url:
-        req=urllib.request.Request(direct_url,headers={"User-Agent":"RaaznamaOfficialShorts/1.3 (educational video; CC BY 4.0 attribution in description)"})
-        raw=urllib.request.urlopen(req,timeout=25).read()
+        headers={"User-Agent":"RaaznamaOfficialShorts/1.4 (educational video; Wikimedia Commons attribution in description)"}
+        raw=None
+        last_error=None
+        # Wikimedia may rate-limit GitHub-hosted runners. Retry once, then use
+        # a public image proxy as a transport fallback for the same verified URL.
+        for attempt in range(2):
+            try:
+                req=urllib.request.Request(direct_url,headers=headers)
+                raw=urllib.request.urlopen(req,timeout=25).read()
+                break
+            except Exception as e:
+                last_error=e
+                print("Direct image retry",attempt+1,"failed:",str(e)[:160])
+                time.sleep(2*(attempt+1))
+        if raw is None:
+            proxy="https://images.weserv.nl/?url="+urllib.parse.quote(direct_url.replace("https://",""),safe="/%()")
+            try:
+                req=urllib.request.Request(proxy,headers=headers)
+                raw=urllib.request.urlopen(req,timeout=35).read()
+                print("IMAGE TRANSPORT FALLBACK: weserv proxy for",query)
+            except Exception as e:
+                raise SystemExit("Verified image URL unavailable after retry and proxy fallback: "+query+" | "+str(e)[:180]) from last_error
         tmp=dest.with_suffix(".download"); tmp.write_bytes(raw)
         test=Image.open(tmp).convert("RGB")
         if test.width<650 or test.height<400 or len(raw)<20000:
