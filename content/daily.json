@@ -1,53 +1,48 @@
 {
-  "date": "2026-12-13",
-  "title": "कावेरी की रेत में मिली 16–18 mm की नई प्रजाति—भारत में पहली बार!",
-  "narration": "कावेरी नदी की रेत में छिपा था एक ऐसा कीड़ा, जिसे भारत में इस रूप में पहले कभी दर्ज नहीं किया गया! वैज्ञानिकों ने इसका नाम रखा Ephoron kanagae। यह एक burrowing mayfly है—इसका बच्चा पानी के नीचे रेत में सुरंग बनाकर रहता है। इसकी लंबाई सिर्फ 16 से 18 मिलीमीटर है, लेकिन इसके जबड़े के आगे छोटे tusks जैसे उभार हैं। इसे कर्नाटक के कोडगु में Napoklu के पास कावेरी की रेतीली तलहटी से खोजा गया। खास बात: भारत में इस genus के winged adults पहले से दर्ज थे, लेकिन इसका larval stage पहली बार औपचारिक रूप से पहचाना गया। यानी नदी की रेत के नीचे भी जैव-विविधता के अनदेखे राज छिपे हैं।",
+  "date": "2026-12-14",
+  "title": "ओडिशा के समुद्रतट पर मिली 3 नई समुद्री प्रजातियाँ—एक पॉलीस्टाइरीन फोम में रहती है!",
+  "narration": "ओडिशा के समुद्रतट पर वैज्ञानिकों को मिली तीन नई समुद्री कृमि प्रजातियाँ—और उनमें से एक पॉलीस्टाइरीन फोम के भीतर रहती मिली! इनका वर्णन Zoological Survey of India के शोधकर्ताओं ने किया है। पहली है Namalycastis mahanadiensis, दूसरी Neanthes polystyreniphila और तीसरी Pseudonereis kalingaensis। खास नाम वाली Neanthes polystyreniphila, Talasari इलाके में मिले polystyrene foam के भीतर पाई गई। लेकिन इसका मतलब यह नहीं कि यह प्लास्टिक खाती है या उसे नष्ट करती है—शोध में ऐसा साबित नहीं हुआ। तीनों प्रजातियाँ Bay of Bengal के estuaries और mudflats से मिलीं। यानी समुद्रतट की झाग और कीचड़ में भी ऐसी जीव-जगत की कहानियाँ छिपी हैं, जिन पर हमारी नज़र नहीं जाती।",
   "scenes": [
     {
-      "caption": "कावेरी की रेत में छिपा नया जीव!",
-      "visual": "Mayfly nymph representative photo, not Ephoron kanagae",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mayfly_nymph.jpg"
+      "caption": "ओडिशा तट पर मिलीं 3 नई समुद्री प्रजातियाँ!",
+      "visual": "marine polychaete ragworm underwater close up"
     },
     {
-      "caption": "नाम: Ephoron kanagae",
-      "visual": "Representative mayfly larva close-up, not exact species",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mayfly_closeup_%2814586136556%29.jpg"
+      "caption": "तीनों Nereididae परिवार की segmented worms हैं",
+      "visual": "Nereididae ragworm marine bristle worm macro photograph"
     },
     {
-      "caption": "लंबाई सिर्फ 16–18 मिलीमीटर",
-      "visual": "Mayfly nymph Rhithrogena representative close-up, not exact species",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Mayfly_nymph_%28rhithrogena_sp.%29_%285789175336%29.png"
+      "caption": "Namalycastis mahanadiensis — Mahanadi के नाम पर",
+      "visual": "mangrove roots estuary mudflat Odisha India"
     },
     {
-      "caption": "रेत में सुरंग बनाने के लिए खास पैर और जबड़े",
-      "visual": "Mayfly nymph dorsal anatomy showing gills and wing buds, representative image",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mayfly_nymph_dorsal_view_wing_buds_paired_gills.JPG"
+      "caption": "Neanthes polystyreniphila — polystyrene foam के भीतर मिली",
+      "visual": "polystyrene foam beach litter close up shoreline"
     },
     {
-      "caption": "मिला कर्नाटक के कोडगु में कावेरी की तलहटी से",
-      "visual": "Cauvery Kaveri river Karnataka India landscape",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Cauvery_Kaveri_River_Karnataka_India.jpg"
+      "caption": "Pseudonereis kalingaensis — Kalinga से प्रेरित नाम",
+      "visual": "Odisha Bay of Bengal rocky sandy coastline Balaramgadi"
     },
     {
-      "caption": "भारत में इस genus का larval stage पहली बार पहचाना गया",
-      "visual": "Mayfly adult close-up, representative mayfly not exact species",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Cauvery_river_flowing.jpg"
+      "caption": "यह प्लास्टिक खाने या नष्ट करने का प्रमाण नहीं है",
+      "visual": "marine research scientist examining polychaete worm specimen microscope"
     }
   ],
-  "description": "कर्नाटक के कोडगु जिले में Napoklu के पास कावेरी नदी की रेतीली तलहटी से वैज्ञानिकों ने Ephoron kanagae नाम की नई burrowing mayfly species का वर्णन किया। इसकी nymph (larval stage) लगभग 16–18 mm लंबी है। भारत में Ephoron genus के winged adults पहले दर्ज थे, लेकिन इस genus के larva की औपचारिक पहचान पहली बार हुई। यह नया जीव नदी की रेत में बिल बनाकर रहता है।\\n\\nVisual note: सभी mayfly photos representative mayfly species के हैं; ये Ephoron kanagae की वास्तविक तस्वीरें नहीं हैं।\\n\\nResearch source (12 Dec 2026): https://researchmatters.in/news/river-cauvery-yields-new-burrowing-mayfly-species-in-a-first-for-india\\nCross-check: https://vajiramandravi.com/current-affairs/ephoron-kanagae/\\n\\nVisual credits (Wikimedia Commons): Cedarwaxwing25, Mayfly nymph.jpg (CC BY-SA 4.0); Thomas Quine, Mayfly Larva (45474720).jpg (CC BY 2.0); Dave Huth, Mayfly nymph (Rhithrogena sp.) (CC BY 2.0); Ian Alexander, Mayfly nymph dorsal view wing buds paired gills.JPG (CC BY-SA 4.0); Ashwin Kumar, Cauvery Kaveri River Karnataka India.jpg (CC BY-SA 2.0); Andy Reago & Chrissy McClarren, Mayfly closeup (CC BY 2.0). Changes: cropped, resized and overlaid with captions. Licences: https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/licenses/by-sa/2.0/ .\\n\\n#RaaznamaOfficial #Cauvery #NewSpecies #Mayfly #Karnataka #Biodiversity #ScienceHindi #HindiShorts",
+  "description": "Zoological Survey of India (ZSI) के Gopalpur स्थित Estuarine Biology Regional Centre के शोधकर्ताओं ने Odisha coast के estuaries और mudflats से Nereididae परिवार की तीन नई marine polychaete worm species का वैज्ञानिक वर्णन किया: Namalycastis mahanadiensis, Neanthes polystyreniphila और Pseudonereis kalingaensis। शोध European Journal of Taxonomy में 10 December 2026 को प्रकाशित हुआ। Neanthes polystyreniphila को Talasari क्षेत्र में polystyrene foam के भीतर पाया गया। महत्वपूर्ण सावधानी: इससे यह निष्कर्ष नहीं निकलता कि यह जीव प्लास्टिक खाता है या उसे biodegrade करता है; paper ऐसा दावा नहीं करता।\n\nResearch paper (10 Dec 2026): https://doi.org/10.5852/ejt.2026.1138.3374\nResearch record: https://www.scilit.com/publications/367030fd4a1c610a8281ada6081da57c\nIndependent report: https://www.thestatesman.com/bhubaneswar/zsi-researchers-discover-three-new-marine-worm-species-off-odisha-coast-1503673083.html\n\nVisuals are representative habitat/research imagery, not verified photographs of the three newly described species.\n\n#RaaznamaOfficial #Odisha #NewSpecies #MarineLife #BayOfBengal #Biodiversity #ScienceHindi #HindiShorts",
   "hashtags": [
     "#RaaznamaOfficial",
-    "#Cauvery",
+    "#Odisha",
     "#NewSpecies",
-    "#Mayfly",
-    "#Karnataka",
+    "#MarineLife",
+    "#BayOfBengal",
     "#Biodiversity",
     "#ScienceHindi",
     "#HindiShorts"
   ],
   "sources": [
-    "https://researchmatters.in/news/river-cauvery-yields-new-burrowing-mayfly-species-in-a-first-for-india",
-    "https://vajiramandravi.com/current-affairs/ephoron-kanagae/"
+    "https://doi.org/10.5852/ejt.2026.1138.3374",
+    "https://www.scilit.com/publications/367030fd4a1c610a8281ada6081da57c",
+    "https://www.thestatesman.com/bhubaneswar/zsi-researchers-discover-three-new-marine-worm-species-off-odisha-coast-1503673083.html"
   ],
-  "thumbnail_concept": "Macro representative mayfly nymph over a sandy riverbed (clearly labelled representative, not the exact new species). Large Hindi text: 'रेत में छिपा नया जीव!' Small text: 'सिर्फ 16–18 mm'."
+  "thumbnail_concept": "Representative marine bristle worm macro photograph beside a small inset of polystyrene beach foam. Large Hindi text: 'फोम के अंदर मिली नई प्रजाति!' Small qualifier: '3 नई समुद्री कृमि species'. Clearly label imagery as representative, not exact species."
 }
